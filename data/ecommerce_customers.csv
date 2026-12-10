@@ -1,0 +1,1001 @@
+Customer_ID,Age,Gender,Country,Device,Preferred_Category,Total_Orders,Total_Spend_USD,Avg_Order_Value_USD,Days_Since_Last_Purchase,Satisfaction_Score,Total_Returns,Discount_Used,Loyalty_Years,Customer_Segment
+CUST-0001,32,Male,Sri Lanka,Desktop,Home & Living,7,488.18,69.74,215,1.2,4,False,0.1,Regular
+CUST-0002,47,Female,Australia,Mobile,Electronics,1,712.23,712.23,22,1.0,0,False,0.7,Potential Loyalist
+CUST-0003,32,Female,Sri Lanka,Mobile,Sports,19,608.84,32.04,244,3.4,2,False,2.3,Regular
+CUST-0004,31,Male,Sri Lanka,Desktop,Electronics,2,298.98,149.49,264,1.1,0,False,1.6,At Risk
+CUST-0005,21,Female,India,Mobile,Electronics,12,913.82,76.15,270,3.9,3,True,1.9,Regular
+CUST-0006,41,Male,Sri Lanka,Mobile,Beauty,13,223.26,17.17,15,1.7,0,False,1.0,Loyal
+CUST-0007,34,Male,Sri Lanka,Desktop,Home & Living,5,752.21,150.44,41,4.7,0,True,0.3,Loyal
+CUST-0008,54,Female,Sri Lanka,Desktop,Sports,3,522.3,174.1,101,4.9,2,False,3.9,Regular
+CUST-0009,32,Male,Sri Lanka,Mobile,Home & Living,13,60.82,4.68,352,3.5,3,False,0.7,Lost
+CUST-0010,60,Male,India,Mobile,Sports,7,693.47,99.07,86,4.5,1,False,4.4,Potential Loyalist
+CUST-0011,37,Female,UAE,Desktop,Fashion,7,1101.35,157.34,283,2.7,3,True,0.8,Lost
+CUST-0012,54,Female,India,Desktop,Fashion,15,218.62,14.57,160,3.1,0,True,1.3,Regular
+CUST-0013,19,Male,Sri Lanka,Desktop,Fashion,17,146.04,8.59,2,3.0,4,False,3.4,Loyal
+CUST-0014,49,Female,India,Mobile,Home & Living,11,468.74,42.61,255,4.2,4,False,2.7,Regular
+CUST-0015,26,Male,Sri Lanka,Mobile,Fashion,3,196.79,65.6,346,3.0,2,True,4.7,At Risk
+CUST-0016,35,Male,Sri Lanka,Desktop,Electronics,18,651.35,36.19,298,2.0,3,False,2.6,Lost
+CUST-0017,29,Male,Sri Lanka,Mobile,Sports,9,649.0,72.11,147,3.9,2,False,4.4,Regular
+CUST-0018,25,Male,UK,Desktop,Electronics,3,1426.67,475.56,99,4.9,1,False,3.5,Regular
+CUST-0019,53,Male,India,Desktop,Fashion,16,250.41,15.65,135,3.9,0,False,3.2,Regular
+CUST-0020,55,Female,Sri Lanka,Tablet,Home & Living,8,436.83,54.6,226,2.4,0,False,1.0,Regular
+CUST-0021,21,Male,UAE,Mobile,Sports,17,1287.14,75.71,158,4.8,4,False,4.8,Regular
+CUST-0022,48,Female,Sri Lanka,Tablet,Beauty,1,639.25,639.25,128,2.5,1,False,2.9,Regular
+CUST-0023,64,Female,Sri Lanka,Tablet,Home & Living,10,178.47,17.85,273,4.4,0,True,1.5,Lost
+CUST-0024,42,Male,UAE,Desktop,Sports,7,398.15,56.88,173,1.8,3,True,2.9,Regular
+CUST-0025,39,Male,Sri Lanka,Mobile,Electronics,17,135.51,7.97,326,2.2,2,False,3.8,Lost
+CUST-0026,56,Male,Sri Lanka,Mobile,Fashion,15,95.84,6.39,308,1.5,1,True,4.0,Lost
+CUST-0027,43,Female,Sri Lanka,Mobile,Fashion,9,830.19,92.24,129,1.7,0,True,0.5,Regular
+CUST-0028,18,Male,Sri Lanka,Tablet,Fashion,5,630.39,126.08,247,1.2,1,False,0.1,Regular
+CUST-0029,64,Male,Sri Lanka,Mobile,Fashion,5,684.45,136.89,218,4.1,4,True,2.2,Regular
+CUST-0030,22,Female,Sri Lanka,Desktop,Home & Living,10,258.04,25.8,96,4.4,4,False,4.7,Regular
+CUST-0031,49,Female,UK,Tablet,Sports,18,1403.22,77.96,33,2.8,2,False,4.1,Loyal
+CUST-0032,61,Male,India,Mobile,Home & Living,14,170.29,12.16,242,3.7,0,True,3.4,Regular
+CUST-0033,58,Male,Sri Lanka,Mobile,Fashion,18,599.05,33.28,217,4.2,0,False,2.8,Regular
+CUST-0034,53,Male,India,Mobile,Electronics,5,566.19,113.24,183,4.0,0,True,2.7,Regular
+CUST-0035,39,Male,Sri Lanka,Mobile,Fashion,4,100.53,25.13,233,4.4,0,False,4.8,Regular
+CUST-0036,33,Male,India,Mobile,Beauty,4,318.08,79.52,144,4.2,4,False,5.0,Regular
+CUST-0037,40,Male,Sri Lanka,Mobile,Electronics,15,496.64,33.11,74,4.3,0,True,3.5,Potential Loyalist
+CUST-0038,44,Female,Sri Lanka,Desktop,Sports,5,99.17,19.83,136,2.5,0,True,4.5,Regular
+CUST-0039,23,Female,India,Desktop,Electronics,12,420.86,35.07,91,2.0,2,False,0.1,Regular
+CUST-0040,37,Female,Sri Lanka,Mobile,Electronics,9,151.64,16.85,348,4.8,3,False,1.1,Lost
+CUST-0041,62,Female,Australia,Tablet,Home & Living,16,571.0,35.69,203,4.7,3,False,2.6,Regular
+CUST-0042,32,Female,India,Mobile,Electronics,3,604.22,201.41,12,4.8,3,True,0.8,Potential Loyalist
+CUST-0043,45,Female,India,Mobile,Electronics,17,712.01,41.88,212,3.4,4,True,4.7,Regular
+CUST-0044,64,Male,Sri Lanka,Tablet,Sports,18,114.37,6.35,5,1.1,0,False,4.9,Loyal
+CUST-0045,42,Female,Sri Lanka,Tablet,Electronics,13,562.59,43.28,105,2.7,0,True,3.5,Regular
+CUST-0046,55,Male,India,Tablet,Electronics,5,539.13,107.83,83,2.0,0,False,3.0,Potential Loyalist
+CUST-0047,57,Male,Sri Lanka,Desktop,Fashion,8,257.73,32.22,250,3.1,2,False,2.8,Regular
+CUST-0048,34,Female,India,Mobile,Beauty,15,79.74,5.32,66,4.2,3,False,3.2,Regular
+CUST-0049,51,Male,India,Mobile,Beauty,15,417.47,27.83,247,3.1,0,True,4.6,Regular
+CUST-0050,37,Female,Sri Lanka,Mobile,Electronics,2,731.25,365.62,235,3.3,2,True,0.6,At Risk
+CUST-0051,33,Female,Sri Lanka,Desktop,Home & Living,3,214.32,71.44,155,3.7,1,True,4.1,Regular
+CUST-0052,39,Female,Sri Lanka,Mobile,Home & Living,9,132.38,14.71,46,2.5,1,True,4.0,Loyal
+CUST-0053,47,Male,India,Mobile,Electronics,17,303.25,17.84,257,1.3,2,True,1.9,Regular
+CUST-0054,45,Female,Sri Lanka,Mobile,Sports,13,327.42,25.19,187,2.0,2,False,2.7,Regular
+CUST-0055,55,Female,Sri Lanka,Mobile,Fashion,5,202.39,40.48,39,2.3,1,True,1.7,Loyal
+CUST-0056,20,Female,Sri Lanka,Desktop,Home & Living,4,415.77,103.94,34,3.2,0,True,1.7,Potential Loyalist
+CUST-0057,51,Female,UK,Mobile,Electronics,6,1300.15,216.69,289,1.0,4,True,0.8,Lost
+CUST-0058,47,Female,Sri Lanka,Mobile,Home & Living,3,729.66,243.22,40,3.8,1,False,0.0,Potential Loyalist
+CUST-0059,55,Female,Australia,Desktop,Electronics,15,1920.61,128.04,26,2.1,3,False,3.6,Champion
+CUST-0060,29,Female,Sri Lanka,Mobile,Fashion,6,524.47,87.41,139,4.7,4,True,1.7,Regular
+CUST-0061,27,Male,Sri Lanka,Tablet,Electronics,2,243.67,121.83,319,3.7,0,False,3.0,At Risk
+CUST-0062,22,Male,UAE,Desktop,Electronics,14,1710.53,122.18,137,1.8,2,False,2.9,Regular
+CUST-0063,28,Female,UAE,Desktop,Beauty,3,469.17,156.39,5,1.9,1,True,2.9,Potential Loyalist
+CUST-0064,56,Female,India,Desktop,Fashion,6,736.28,122.71,63,3.0,0,True,2.7,Potential Loyalist
+CUST-0065,56,Female,Sri Lanka,Mobile,Fashion,7,824.49,117.78,42,1.6,4,False,2.9,Loyal
+CUST-0066,50,Male,Australia,Desktop,Sports,1,1356.66,1356.66,86,3.9,4,True,4.1,Potential Loyalist
+CUST-0067,62,Female,Sri Lanka,Mobile,Home & Living,8,299.24,37.41,47,2.6,4,False,3.5,Loyal
+CUST-0068,44,Male,India,Mobile,Beauty,10,174.47,17.45,134,2.6,1,True,2.9,Regular
+CUST-0069,50,Male,India,Mobile,Home & Living,12,592.06,49.34,324,4.2,4,True,2.9,Lost
+CUST-0070,46,Female,India,Mobile,Sports,11,666.95,60.63,302,1.9,1,True,4.6,Lost
+CUST-0071,57,Male,UK,Desktop,Electronics,9,943.07,104.79,313,1.0,0,False,4.3,Lost
+CUST-0072,35,Male,UK,Mobile,Fashion,11,1526.82,138.8,251,1.6,0,False,4.6,Regular
+CUST-0073,60,Male,Sri Lanka,Desktop,Fashion,17,52.12,3.07,84,2.8,3,True,5.0,Regular
+CUST-0074,49,Male,India,Mobile,Fashion,19,575.57,30.29,158,1.8,4,False,2.9,Regular
+CUST-0075,64,Male,Sri Lanka,Mobile,Electronics,17,432.95,25.47,166,4.1,3,False,4.7,Regular
+CUST-0076,36,Female,Sri Lanka,Desktop,Electronics,18,408.89,22.72,8,1.1,2,False,0.1,Loyal
+CUST-0077,54,Male,Sri Lanka,Mobile,Beauty,15,587.22,39.15,291,2.0,2,False,0.7,Lost
+CUST-0078,35,Male,Sri Lanka,Mobile,Sports,19,96.91,5.1,36,3.6,1,False,1.7,Loyal
+CUST-0079,20,Female,Sri Lanka,Mobile,Sports,5,235.5,47.1,256,3.2,1,True,4.9,Regular
+CUST-0080,27,Male,UAE,Mobile,Home & Living,17,1473.41,86.67,209,2.1,1,True,0.7,Regular
+CUST-0081,43,Female,UAE,Mobile,Home & Living,5,408.53,81.71,146,3.1,1,True,2.8,Regular
+CUST-0082,29,Female,India,Mobile,Fashion,6,63.66,10.61,98,3.4,0,False,4.2,Regular
+CUST-0083,63,Female,Sri Lanka,Mobile,Electronics,11,152.65,13.88,181,3.4,1,False,2.2,Regular
+CUST-0084,56,Male,UK,Desktop,Electronics,15,2273.42,151.56,69,2.9,1,True,3.0,Potential Loyalist
+CUST-0085,62,Female,Sri Lanka,Mobile,Fashion,2,436.07,218.03,201,2.4,0,False,2.2,At Risk
+CUST-0086,54,Male,Sri Lanka,Mobile,Beauty,6,803.77,133.96,275,2.3,2,True,4.8,Lost
+CUST-0087,29,Male,Sri Lanka,Mobile,Beauty,8,743.88,92.98,81,3.6,0,False,3.5,Potential Loyalist
+CUST-0088,64,Female,Sri Lanka,Mobile,Home & Living,17,428.44,25.2,86,4.7,4,True,0.6,Potential Loyalist
+CUST-0089,35,Male,Sri Lanka,Desktop,Home & Living,3,84.57,28.19,103,1.1,2,False,4.4,Regular
+CUST-0090,40,Female,India,Mobile,Home & Living,17,290.87,17.11,210,3.1,4,True,0.1,Regular
+CUST-0091,30,Female,UK,Mobile,Fashion,3,1580.34,526.78,302,2.4,0,False,3.1,At Risk
+CUST-0092,27,Male,UK,Mobile,Electronics,5,1097.89,219.58,177,1.4,1,True,0.2,Regular
+CUST-0093,32,Female,Sri Lanka,Mobile,Home & Living,4,300.13,75.03,293,4.1,2,False,4.4,Lost
+CUST-0094,30,Female,India,Tablet,Sports,4,542.31,135.58,148,4.4,4,True,0.2,Regular
+CUST-0095,20,Male,Sri Lanka,Desktop,Fashion,15,576.76,38.45,9,4.7,1,True,2.6,Champion
+CUST-0096,41,Male,Sri Lanka,Desktop,Electronics,13,353.62,27.2,89,3.4,4,False,1.3,Potential Loyalist
+CUST-0097,20,Male,Sri Lanka,Tablet,Electronics,9,648.96,72.11,25,3.2,2,True,0.0,Loyal
+CUST-0098,43,Female,India,Mobile,Fashion,16,828.15,51.76,81,1.2,4,False,4.1,Potential Loyalist
+CUST-0099,57,Female,Sri Lanka,Mobile,Electronics,6,252.4,42.07,336,3.6,0,True,1.7,Lost
+CUST-0100,59,Male,Sri Lanka,Mobile,Sports,7,661.9,94.56,45,4.5,2,True,4.1,Loyal
+CUST-0101,48,Male,Sri Lanka,Mobile,Home & Living,13,468.53,36.04,295,1.8,4,False,3.2,Lost
+CUST-0102,41,Female,Sri Lanka,Desktop,Fashion,19,161.62,8.51,74,2.7,1,False,4.7,Regular
+CUST-0103,37,Female,Sri Lanka,Desktop,Sports,17,111.81,6.58,193,1.2,2,False,3.4,Regular
+CUST-0104,52,Male,Sri Lanka,Mobile,Home & Living,11,381.14,34.65,79,4.3,2,False,1.4,Potential Loyalist
+CUST-0105,52,Male,Australia,Mobile,Home & Living,11,662.18,60.2,130,4.1,3,True,4.8,Regular
+CUST-0106,46,Female,Sri Lanka,Tablet,Electronics,6,402.75,67.12,257,2.3,1,True,3.3,Regular
+CUST-0107,61,Male,Sri Lanka,Mobile,Sports,14,684.16,48.87,93,4.1,2,False,3.1,Regular
+CUST-0108,41,Male,Sri Lanka,Tablet,Home & Living,14,504.72,36.05,222,1.5,0,True,2.8,Regular
+CUST-0109,39,Female,Sri Lanka,Mobile,Electronics,8,232.65,29.08,205,1.6,4,True,2.4,Regular
+CUST-0110,28,Female,India,Desktop,Electronics,6,808.48,134.75,267,2.9,0,False,0.7,Regular
+CUST-0111,45,Female,Sri Lanka,Desktop,Fashion,18,437.13,24.29,2,3.1,0,True,0.4,Loyal
+CUST-0112,55,Female,Sri Lanka,Mobile,Beauty,18,640.01,35.56,106,1.7,0,True,4.5,Regular
+CUST-0113,56,Male,India,Desktop,Fashion,12,314.8,26.23,178,3.5,3,False,0.4,Regular
+CUST-0114,23,Female,UK,Desktop,Home & Living,3,961.99,320.66,188,3.9,2,False,3.3,At Risk
+CUST-0115,36,Male,Sri Lanka,Tablet,Electronics,8,347.69,43.46,309,3.6,2,True,3.3,Lost
+CUST-0116,58,Female,Sri Lanka,Mobile,Sports,19,119.16,6.27,93,2.7,0,True,4.8,Regular
+CUST-0117,37,Female,Sri Lanka,Desktop,Home & Living,18,689.82,38.32,96,3.4,1,False,4.4,Regular
+CUST-0118,56,Female,UK,Mobile,Electronics,12,1324.01,110.33,18,3.5,0,False,4.5,Champion
+CUST-0119,31,Female,Sri Lanka,Tablet,Fashion,5,153.72,30.74,41,2.0,3,False,2.9,Loyal
+CUST-0120,23,Male,India,Desktop,Electronics,2,324.79,162.4,261,2.3,3,False,2.3,At Risk
+CUST-0121,31,Male,Sri Lanka,Mobile,Beauty,12,437.44,36.45,257,2.8,2,True,1.8,Regular
+CUST-0122,54,Male,Sri Lanka,Mobile,Fashion,17,512.1,30.12,44,2.8,3,True,4.9,Loyal
+CUST-0123,37,Male,Sri Lanka,Mobile,Fashion,3,519.87,173.29,245,1.4,0,True,0.7,At Risk
+CUST-0124,60,Female,Australia,Mobile,Electronics,7,966.87,138.12,178,2.4,3,True,0.7,Regular
+CUST-0125,25,Female,UK,Tablet,Home & Living,8,552.71,69.09,358,4.5,1,False,1.9,Lost
+CUST-0126,34,Female,Sri Lanka,Desktop,Home & Living,17,567.25,33.37,328,4.2,3,True,3.3,Lost
+CUST-0127,58,Male,Sri Lanka,Mobile,Beauty,18,566.2,31.46,63,4.9,0,False,0.5,Potential Loyalist
+CUST-0128,21,Male,Sri Lanka,Desktop,Sports,4,665.72,166.43,82,4.5,2,True,1.5,Potential Loyalist
+CUST-0129,32,Male,India,Desktop,Electronics,15,547.04,36.47,316,3.2,0,True,1.1,Lost
+CUST-0130,25,Male,Sri Lanka,Desktop,Fashion,14,514.71,36.77,85,4.5,1,True,1.7,Potential Loyalist
+CUST-0131,54,Female,Sri Lanka,Mobile,Beauty,11,450.7,40.97,326,4.0,3,True,1.0,Lost
+CUST-0132,32,Male,Sri Lanka,Mobile,Electronics,15,654.99,43.67,141,2.4,1,False,2.6,Regular
+CUST-0133,64,Male,India,Mobile,Fashion,10,507.13,50.71,146,2.6,4,True,0.9,Regular
+CUST-0134,56,Female,India,Mobile,Fashion,17,597.45,35.14,298,4.7,3,False,2.8,Lost
+CUST-0135,64,Female,Sri Lanka,Tablet,Fashion,9,560.1,62.23,271,3.4,1,False,3.8,Lost
+CUST-0136,54,Male,India,Mobile,Home & Living,4,580.7,145.18,202,4.2,2,False,2.9,Regular
+CUST-0137,61,Male,Sri Lanka,Desktop,Electronics,17,185.22,10.9,293,3.6,3,False,1.3,Lost
+CUST-0138,42,Male,India,Tablet,Electronics,18,146.5,8.14,125,3.9,0,True,4.1,Regular
+CUST-0139,59,Female,India,Tablet,Fashion,4,525.14,131.28,353,3.4,0,True,1.8,Lost
+CUST-0140,19,Male,Sri Lanka,Desktop,Fashion,8,118.02,14.75,50,3.7,3,True,3.3,Loyal
+CUST-0141,55,Female,Australia,Mobile,Home & Living,8,1647.35,205.92,36,4.8,4,True,2.7,Loyal
+CUST-0142,33,Male,Sri Lanka,Mobile,Beauty,8,308.21,38.53,144,2.5,3,True,3.7,Regular
+CUST-0143,47,Male,UAE,Mobile,Sports,18,1169.03,64.95,288,1.5,3,False,0.2,Lost
+CUST-0144,62,Female,Sri Lanka,Mobile,Home & Living,9,116.18,12.91,323,2.6,1,False,4.6,Lost
+CUST-0145,54,Female,Sri Lanka,Mobile,Sports,17,360.51,21.21,82,3.5,1,False,4.0,Potential Loyalist
+CUST-0146,32,Male,Sri Lanka,Mobile,Sports,2,160.23,80.11,206,4.9,1,True,4.3,At Risk
+CUST-0147,18,Female,UK,Desktop,Electronics,3,1945.56,648.52,25,3.7,1,True,0.7,Potential Loyalist
+CUST-0148,29,Female,Australia,Tablet,Sports,13,1349.29,103.79,20,2.8,3,True,0.1,Champion
+CUST-0149,36,Male,India,Mobile,Electronics,2,465.72,232.86,130,2.9,1,False,4.9,Regular
+CUST-0150,38,Male,Sri Lanka,Mobile,Beauty,19,241.69,12.72,252,3.5,3,False,3.1,Regular
+CUST-0151,53,Female,Sri Lanka,Mobile,Fashion,5,426.71,85.34,62,3.6,2,False,4.1,Potential Loyalist
+CUST-0152,22,Female,UAE,Mobile,Electronics,6,722.58,120.43,138,3.7,4,True,1.2,Regular
+CUST-0153,54,Female,Australia,Tablet,Fashion,3,1116.41,372.14,191,3.0,4,True,1.6,At Risk
+CUST-0154,52,Female,UAE,Mobile,Electronics,6,740.08,123.35,42,4.6,0,False,4.7,Loyal
+CUST-0155,46,Female,UAE,Mobile,Fashion,8,1394.56,174.32,203,3.0,2,True,4.4,Regular
+CUST-0156,36,Male,Sri Lanka,Mobile,Home & Living,5,648.1,129.62,200,1.3,2,False,0.5,Regular
+CUST-0157,38,Female,Sri Lanka,Mobile,Fashion,4,372.63,93.16,211,3.6,3,False,2.7,Regular
+CUST-0158,27,Female,UAE,Mobile,Fashion,17,365.99,21.53,256,1.9,0,True,0.6,Regular
+CUST-0159,58,Female,India,Desktop,Home & Living,18,415.89,23.11,164,2.2,1,False,3.7,Regular
+CUST-0160,51,Female,UAE,Mobile,Fashion,8,733.74,91.72,153,2.5,3,True,1.4,Regular
+CUST-0161,49,Female,UK,Mobile,Electronics,3,554.67,184.89,222,4.4,0,False,3.2,At Risk
+CUST-0162,25,Female,Sri Lanka,Desktop,Electronics,12,384.78,32.06,256,3.2,2,False,3.6,Regular
+CUST-0163,32,Male,Sri Lanka,Mobile,Sports,15,775.66,51.71,88,2.4,2,False,3.1,Potential Loyalist
+CUST-0164,46,Male,Sri Lanka,Mobile,Home & Living,5,417.22,83.44,362,3.2,0,False,1.4,Lost
+CUST-0165,59,Female,Sri Lanka,Desktop,Fashion,14,296.34,21.17,66,2.4,4,False,4.2,Regular
+CUST-0166,34,Female,UAE,Mobile,Beauty,11,1322.41,120.22,223,2.2,2,True,2.2,Regular
+CUST-0167,52,Female,UAE,Mobile,Electronics,8,954.69,119.34,202,3.5,3,True,2.0,Regular
+CUST-0168,31,Male,UK,Desktop,Home & Living,4,538.82,134.71,24,3.7,1,True,1.6,Potential Loyalist
+CUST-0169,39,Male,India,Desktop,Electronics,6,538.71,89.79,356,3.1,4,True,2.2,Lost
+CUST-0170,45,Female,Sri Lanka,Desktop,Home & Living,13,694.44,53.42,198,3.5,2,False,3.7,Regular
+CUST-0171,33,Female,UAE,Mobile,Home & Living,10,913.88,91.39,107,1.1,4,False,3.9,Regular
+CUST-0172,63,Male,Sri Lanka,Mobile,Electronics,5,330.14,66.03,74,4.7,3,True,3.6,Potential Loyalist
+CUST-0173,41,Male,Sri Lanka,Desktop,Home & Living,14,651.65,46.55,188,2.6,3,False,0.3,Regular
+CUST-0174,39,Female,Sri Lanka,Mobile,Sports,14,211.67,15.12,336,2.5,1,True,0.8,Lost
+CUST-0175,37,Male,UK,Desktop,Home & Living,4,1243.71,310.93,7,1.3,1,False,0.6,Potential Loyalist
+CUST-0176,59,Male,UK,Desktop,Home & Living,14,1836.83,131.2,314,4.9,4,True,2.8,Lost
+CUST-0177,38,Male,Sri Lanka,Desktop,Electronics,9,252.45,28.05,117,1.9,1,False,2.7,Regular
+CUST-0178,51,Male,Australia,Mobile,Fashion,7,1423.04,203.29,17,3.5,1,True,4.7,Loyal
+CUST-0179,27,Female,UAE,Mobile,Fashion,7,808.55,115.51,344,4.1,3,False,4.0,Lost
+CUST-0180,24,Female,Sri Lanka,Desktop,Home & Living,4,505.74,126.44,214,1.1,4,True,1.3,Regular
+CUST-0181,45,Female,UK,Desktop,Electronics,3,629.27,209.76,97,2.6,2,False,4.1,Regular
+CUST-0182,22,Male,Sri Lanka,Tablet,Fashion,10,169.89,16.99,297,3.3,4,False,1.0,Lost
+CUST-0183,59,Female,UK,Mobile,Beauty,2,1238.75,619.38,259,4.6,2,True,1.0,At Risk
+CUST-0184,49,Male,Sri Lanka,Desktop,Sports,4,183.68,45.92,246,4.4,0,False,4.8,Regular
+CUST-0185,38,Male,Sri Lanka,Desktop,Home & Living,6,348.35,58.06,59,1.6,2,True,0.1,Loyal
+CUST-0186,22,Female,UAE,Tablet,Beauty,9,794.08,88.23,134,3.8,3,False,3.3,Regular
+CUST-0187,51,Female,Sri Lanka,Desktop,Electronics,16,770.07,48.13,248,1.3,0,True,1.7,Regular
+CUST-0188,28,Female,Sri Lanka,Desktop,Home & Living,17,586.13,34.48,139,4.4,2,True,3.4,Regular
+CUST-0189,45,Female,Sri Lanka,Desktop,Home & Living,1,198.99,198.99,343,1.3,2,False,1.5,At Risk
+CUST-0190,63,Male,Sri Lanka,Desktop,Home & Living,17,805.15,47.36,355,1.2,1,False,0.0,Lost
+CUST-0191,63,Female,Sri Lanka,Mobile,Fashion,8,594.73,74.34,147,4.9,2,True,3.7,Regular
+CUST-0192,39,Male,UK,Desktop,Beauty,19,1060.7,55.83,275,4.2,3,False,2.8,Lost
+CUST-0193,36,Male,India,Desktop,Electronics,6,114.01,19.0,164,1.4,0,False,1.5,Regular
+CUST-0194,58,Male,India,Mobile,Home & Living,4,501.58,125.39,264,4.5,4,False,0.9,Regular
+CUST-0195,47,Male,Sri Lanka,Mobile,Electronics,14,286.52,20.47,255,3.6,3,False,3.7,Regular
+CUST-0196,21,Male,India,Desktop,Beauty,1,79.8,79.8,343,2.7,3,False,0.7,At Risk
+CUST-0197,46,Female,Sri Lanka,Mobile,Electronics,6,789.0,131.5,157,3.6,3,True,2.4,Regular
+CUST-0198,41,Female,India,Desktop,Fashion,1,551.53,551.53,262,4.6,1,False,0.2,At Risk
+CUST-0199,59,Female,Sri Lanka,Tablet,Fashion,17,313.14,18.42,142,3.4,4,False,2.7,Regular
+CUST-0200,25,Male,UK,Mobile,Electronics,7,742.17,106.02,192,3.1,2,True,4.1,Regular
+CUST-0201,41,Male,Sri Lanka,Mobile,Fashion,9,576.34,64.04,192,3.8,2,False,0.8,Regular
+CUST-0202,29,Male,Sri Lanka,Desktop,Beauty,13,577.08,44.39,240,2.2,1,False,0.0,Regular
+CUST-0203,47,Male,India,Mobile,Fashion,15,108.71,7.25,146,1.5,0,True,0.6,Regular
+CUST-0204,50,Female,Sri Lanka,Mobile,Sports,9,342.19,38.02,285,3.7,1,False,2.5,Lost
+CUST-0205,56,Male,Sri Lanka,Desktop,Home & Living,2,600.09,300.05,350,1.6,0,False,2.2,At Risk
+CUST-0206,43,Male,Sri Lanka,Tablet,Electronics,6,746.71,124.45,107,2.7,2,False,4.3,Regular
+CUST-0207,51,Female,India,Mobile,Home & Living,12,452.19,37.68,63,1.4,2,True,3.0,Potential Loyalist
+CUST-0208,41,Male,UAE,Mobile,Fashion,5,529.39,105.88,56,4.0,3,False,1.9,Loyal
+CUST-0209,48,Male,Sri Lanka,Desktop,Home & Living,17,532.2,31.31,325,3.1,3,False,0.5,Lost
+CUST-0210,22,Female,Sri Lanka,Mobile,Fashion,3,928.44,309.48,260,1.4,2,True,0.1,At Risk
+CUST-0211,47,Male,UAE,Mobile,Beauty,5,1540.12,308.02,357,2.9,3,False,0.4,Lost
+CUST-0212,34,Female,India,Mobile,Sports,4,363.92,90.98,305,3.1,4,False,2.2,Lost
+CUST-0213,62,Female,Sri Lanka,Mobile,Fashion,14,99.85,7.13,21,4.9,3,False,0.7,Loyal
+CUST-0214,51,Male,Sri Lanka,Mobile,Sports,17,384.3,22.61,338,3.5,0,False,3.7,Lost
+CUST-0215,34,Male,Sri Lanka,Desktop,Home & Living,2,795.09,397.55,173,2.8,4,False,0.3,Regular
+CUST-0216,63,Male,India,Mobile,Sports,19,765.6,40.29,304,1.4,3,False,1.9,Lost
+CUST-0217,41,Male,Sri Lanka,Mobile,Fashion,19,519.91,27.36,179,4.6,2,False,3.8,Regular
+CUST-0218,52,Male,India,Mobile,Fashion,13,128.74,9.9,225,4.6,2,True,0.2,Regular
+CUST-0219,48,Male,Australia,Desktop,Fashion,11,1888.54,171.69,298,3.5,4,False,1.4,Lost
+CUST-0220,47,Male,Sri Lanka,Mobile,Home & Living,8,956.33,119.54,327,1.0,2,False,3.7,Lost
+CUST-0221,25,Female,Sri Lanka,Desktop,Home & Living,1,619.16,619.16,194,1.4,0,True,3.4,At Risk
+CUST-0222,52,Male,Sri Lanka,Mobile,Fashion,13,617.91,47.53,290,1.0,2,True,0.4,Lost
+CUST-0223,33,Female,India,Mobile,Electronics,13,169.5,13.04,290,2.1,2,False,4.2,Lost
+CUST-0224,30,Female,India,Desktop,Sports,17,346.35,20.37,32,2.8,1,False,3.2,Loyal
+CUST-0225,45,Female,India,Mobile,Sports,15,283.22,18.88,191,1.5,2,True,2.5,Regular
+CUST-0226,51,Female,Sri Lanka,Desktop,Home & Living,17,235.15,13.83,241,3.0,1,False,4.5,Regular
+CUST-0227,58,Female,India,Mobile,Sports,11,854.05,77.64,107,2.1,2,False,4.5,Regular
+CUST-0228,23,Male,UK,Mobile,Home & Living,5,1647.21,329.44,218,3.3,3,False,0.0,Regular
+CUST-0229,60,Male,Sri Lanka,Desktop,Fashion,12,659.78,54.98,281,2.2,4,False,5.0,Lost
+CUST-0230,56,Female,Sri Lanka,Mobile,Electronics,15,316.26,21.08,256,2.5,3,False,0.9,Regular
+CUST-0231,48,Female,India,Desktop,Electronics,6,324.73,54.12,100,3.7,4,True,4.7,Regular
+CUST-0232,45,Male,Sri Lanka,Tablet,Electronics,8,88.01,11.0,65,4.6,3,False,4.1,Regular
+CUST-0233,61,Male,UAE,Mobile,Electronics,13,1071.21,82.4,280,4.4,0,False,2.5,Lost
+CUST-0234,29,Male,Sri Lanka,Mobile,Fashion,11,66.12,6.01,188,2.6,0,False,3.9,Regular
+CUST-0235,29,Female,India,Mobile,Fashion,15,70.42,4.69,162,1.7,4,False,1.1,Regular
+CUST-0236,33,Female,India,Mobile,Sports,13,651.06,50.08,111,3.7,2,False,1.5,Regular
+CUST-0237,21,Male,Sri Lanka,Desktop,Electronics,2,606.67,303.33,205,4.0,3,False,4.7,At Risk
+CUST-0238,37,Female,UAE,Mobile,Sports,9,1283.58,142.62,90,1.8,1,False,1.6,Potential Loyalist
+CUST-0239,25,Male,Sri Lanka,Desktop,Fashion,11,308.36,28.03,49,4.8,3,True,3.4,Loyal
+CUST-0240,22,Female,India,Mobile,Beauty,1,263.48,263.48,226,2.0,4,False,3.1,At Risk
+CUST-0241,35,Female,UK,Mobile,Electronics,3,667.45,222.48,93,2.9,4,False,4.9,Regular
+CUST-0242,48,Male,UAE,Mobile,Beauty,16,1532.1,95.76,252,5.0,2,False,1.3,Regular
+CUST-0243,40,Male,Sri Lanka,Mobile,Home & Living,6,452.7,75.45,285,4.6,1,True,4.8,Lost
+CUST-0244,30,Female,Australia,Desktop,Electronics,4,1491.9,372.98,321,2.8,0,False,3.9,Lost
+CUST-0245,54,Male,Sri Lanka,Mobile,Fashion,10,356.51,35.65,216,4.2,1,False,1.3,Regular
+CUST-0246,20,Male,Sri Lanka,Desktop,Beauty,4,46.08,11.52,248,5.0,1,True,3.8,Regular
+CUST-0247,37,Female,Sri Lanka,Desktop,Beauty,17,722.38,42.49,346,2.4,1,True,2.9,Lost
+CUST-0248,18,Male,Sri Lanka,Mobile,Beauty,10,839.09,83.91,41,1.2,1,True,3.4,Loyal
+CUST-0249,22,Female,Sri Lanka,Desktop,Sports,3,439.67,146.56,109,2.4,1,False,3.9,Regular
+CUST-0250,62,Male,Sri Lanka,Mobile,Fashion,19,196.72,10.35,46,1.8,0,True,4.4,Loyal
+CUST-0251,41,Male,Sri Lanka,Desktop,Electronics,4,92.37,23.09,24,2.4,3,False,2.7,Regular
+CUST-0252,62,Male,Sri Lanka,Mobile,Home & Living,9,116.72,12.97,249,1.2,4,True,1.0,Regular
+CUST-0253,20,Female,Sri Lanka,Desktop,Home & Living,4,105.53,26.38,38,3.9,3,False,2.1,Regular
+CUST-0254,54,Female,Sri Lanka,Desktop,Fashion,14,563.29,40.23,47,4.2,4,True,1.9,Loyal
+CUST-0255,27,Female,Sri Lanka,Mobile,Home & Living,9,228.49,25.39,10,2.9,0,True,3.6,Loyal
+CUST-0256,18,Female,UAE,Desktop,Sports,17,594.22,34.95,88,1.6,2,True,0.6,Potential Loyalist
+CUST-0257,34,Male,UK,Mobile,Sports,9,542.1,60.23,262,3.7,4,False,3.6,Regular
+CUST-0258,18,Male,India,Mobile,Electronics,4,459.03,114.76,128,4.6,0,False,0.1,Regular
+CUST-0259,51,Female,UAE,Mobile,Fashion,19,629.97,33.16,168,1.2,0,False,0.6,Regular
+CUST-0260,52,Female,Australia,Tablet,Electronics,11,962.84,87.53,148,3.7,3,False,3.4,Regular
+CUST-0261,31,Male,UAE,Desktop,Electronics,16,1176.18,73.51,179,1.0,3,True,2.0,Regular
+CUST-0262,34,Female,Sri Lanka,Tablet,Fashion,14,388.64,27.76,59,2.4,1,False,1.7,Loyal
+CUST-0263,56,Male,Sri Lanka,Tablet,Electronics,7,559.41,79.92,14,4.1,4,True,1.4,Loyal
+CUST-0264,25,Male,Sri Lanka,Mobile,Home & Living,17,369.33,21.73,58,1.5,0,False,2.1,Loyal
+CUST-0265,24,Female,Sri Lanka,Mobile,Home & Living,3,185.11,61.7,124,3.2,1,True,0.4,Regular
+CUST-0266,58,Male,Australia,Mobile,Fashion,3,1481.64,493.88,309,1.1,2,False,2.3,At Risk
+CUST-0267,58,Female,India,Mobile,Electronics,2,271.87,135.94,65,1.5,0,False,3.7,Regular
+CUST-0268,39,Male,UK,Desktop,Fashion,13,1021.38,78.57,301,3.3,0,False,1.1,Lost
+CUST-0269,59,Female,UAE,Desktop,Sports,6,468.81,78.14,283,2.7,2,True,4.0,Lost
+CUST-0270,46,Female,UK,Mobile,Electronics,19,1199.0,63.11,273,3.2,0,False,0.5,Lost
+CUST-0271,64,Male,Sri Lanka,Desktop,Electronics,1,53.42,53.42,69,1.3,1,False,3.7,Regular
+CUST-0272,33,Male,India,Mobile,Electronics,10,881.2,88.12,127,4.3,2,False,2.0,Regular
+CUST-0273,44,Male,India,Mobile,Sports,10,98.4,9.84,107,3.2,0,False,4.3,Regular
+CUST-0274,38,Male,Sri Lanka,Mobile,Sports,6,684.87,114.14,114,3.6,4,False,2.5,Regular
+CUST-0275,30,Female,UAE,Mobile,Sports,11,899.94,81.81,324,1.8,0,False,3.3,Lost
+CUST-0276,38,Female,Sri Lanka,Mobile,Sports,10,121.08,12.11,242,4.5,4,False,4.0,Regular
+CUST-0277,44,Female,Sri Lanka,Mobile,Fashion,13,416.94,32.07,32,4.2,4,True,2.5,Loyal
+CUST-0278,38,Male,UK,Tablet,Home & Living,13,617.23,47.48,150,3.1,4,False,4.3,Regular
+CUST-0279,39,Male,UAE,Mobile,Home & Living,13,926.57,71.27,112,1.5,0,False,2.7,Regular
+CUST-0280,39,Female,UAE,Mobile,Home & Living,11,780.68,70.97,122,2.4,3,True,1.1,Regular
+CUST-0281,64,Male,Sri Lanka,Mobile,Fashion,15,248.16,16.54,152,3.5,4,False,4.4,Regular
+CUST-0282,64,Female,India,Desktop,Fashion,2,195.61,97.81,246,3.3,4,True,3.0,At Risk
+CUST-0283,56,Male,Sri Lanka,Mobile,Fashion,7,481.26,68.75,282,4.6,1,False,0.1,Lost
+CUST-0284,20,Male,UAE,Mobile,Fashion,16,847.5,52.97,156,3.8,0,False,1.0,Regular
+CUST-0285,58,Female,Sri Lanka,Mobile,Fashion,19,494.39,26.02,271,2.9,4,False,0.1,Lost
+CUST-0286,49,Female,Sri Lanka,Mobile,Home & Living,15,416.28,27.75,292,4.4,3,True,1.9,Lost
+CUST-0287,37,Male,UAE,Tablet,Home & Living,3,862.18,287.39,182,3.9,2,True,1.8,At Risk
+CUST-0288,60,Male,Sri Lanka,Tablet,Electronics,2,356.05,178.03,49,2.5,3,True,0.2,Potential Loyalist
+CUST-0289,54,Male,India,Mobile,Fashion,17,251.95,14.82,211,3.5,4,False,1.7,Regular
+CUST-0290,34,Female,Sri Lanka,Mobile,Fashion,4,575.15,143.79,245,3.5,1,False,3.6,Regular
+CUST-0291,57,Female,Sri Lanka,Mobile,Home & Living,12,758.6,63.22,207,3.2,1,True,4.1,Regular
+CUST-0292,55,Female,India,Mobile,Fashion,3,556.35,185.45,129,3.1,3,True,3.3,Regular
+CUST-0293,56,Female,UAE,Desktop,Fashion,6,1433.46,238.91,357,4.0,0,True,1.3,Lost
+CUST-0294,49,Male,Sri Lanka,Mobile,Fashion,14,499.24,35.66,217,4.6,2,False,2.2,Regular
+CUST-0295,19,Female,India,Desktop,Home & Living,6,552.67,92.11,276,4.6,4,False,4.3,Lost
+CUST-0296,48,Male,Australia,Mobile,Electronics,17,1322.79,77.81,187,4.4,2,True,1.6,Regular
+CUST-0297,31,Male,Sri Lanka,Tablet,Home & Living,4,472.72,118.18,207,3.0,1,False,4.3,Regular
+CUST-0298,21,Male,India,Tablet,Home & Living,11,661.05,60.1,61,2.6,3,False,1.9,Potential Loyalist
+CUST-0299,22,Female,Sri Lanka,Desktop,Beauty,12,401.02,33.42,246,4.2,3,False,4.7,Regular
+CUST-0300,35,Male,UAE,Mobile,Electronics,12,1410.26,117.52,59,3.8,0,False,3.7,Loyal
+CUST-0301,32,Male,UAE,Mobile,Electronics,18,374.35,20.8,93,4.8,1,False,3.0,Regular
+CUST-0302,57,Female,India,Desktop,Home & Living,3,813.55,271.18,90,2.6,4,False,3.2,Potential Loyalist
+CUST-0303,25,Male,Sri Lanka,Mobile,Electronics,8,409.64,51.2,209,3.4,3,False,3.0,Regular
+CUST-0304,64,Male,India,Desktop,Home & Living,9,397.53,44.17,212,1.9,0,False,2.3,Regular
+CUST-0305,63,Female,UAE,Mobile,Electronics,12,428.65,35.72,64,4.6,4,True,0.4,Potential Loyalist
+CUST-0306,37,Female,Sri Lanka,Mobile,Electronics,15,650.01,43.33,293,4.0,3,False,1.6,Lost
+CUST-0307,27,Female,Sri Lanka,Mobile,Electronics,13,261.11,20.09,101,1.7,3,True,4.3,Regular
+CUST-0308,39,Male,Sri Lanka,Mobile,Electronics,14,310.45,22.18,192,3.3,2,True,4.4,Regular
+CUST-0309,48,Male,Sri Lanka,Mobile,Beauty,2,576.64,288.32,89,3.3,2,False,1.0,Potential Loyalist
+CUST-0310,56,Male,Sri Lanka,Mobile,Home & Living,8,591.8,73.97,219,3.1,4,False,2.4,Regular
+CUST-0311,52,Male,UAE,Desktop,Sports,7,439.64,62.81,345,3.1,4,False,2.6,Lost
+CUST-0312,43,Female,UAE,Desktop,Electronics,7,918.79,131.26,333,3.6,3,False,2.5,Lost
+CUST-0313,39,Female,Sri Lanka,Desktop,Beauty,8,457.6,57.2,6,2.5,2,False,1.7,Loyal
+CUST-0314,22,Male,UAE,Mobile,Electronics,9,997.76,110.86,213,4.5,3,False,4.0,Regular
+CUST-0315,34,Male,India,Mobile,Electronics,15,346.42,23.09,58,1.9,2,True,1.0,Loyal
+CUST-0316,30,Male,Sri Lanka,Mobile,Home & Living,16,418.15,26.13,246,2.7,0,False,1.9,Regular
+CUST-0317,30,Female,UAE,Desktop,Fashion,16,1137.88,71.12,116,3.7,3,False,0.3,Regular
+CUST-0318,26,Male,Sri Lanka,Desktop,Home & Living,3,187.82,62.61,208,1.9,3,True,3.0,At Risk
+CUST-0319,29,Female,Sri Lanka,Mobile,Electronics,19,716.39,37.7,171,3.6,0,False,2.8,Regular
+CUST-0320,39,Female,UK,Mobile,Fashion,19,533.96,28.1,233,2.1,2,True,4.8,Regular
+CUST-0321,56,Male,India,Mobile,Sports,19,446.0,23.47,28,4.4,4,False,1.4,Loyal
+CUST-0322,30,Female,Sri Lanka,Mobile,Electronics,9,551.08,61.23,188,5.0,1,True,1.6,Regular
+CUST-0323,35,Female,UAE,Tablet,Electronics,12,829.88,69.16,208,2.8,3,True,3.6,Regular
+CUST-0324,31,Male,Sri Lanka,Mobile,Home & Living,3,660.45,220.15,118,3.6,1,True,0.9,Regular
+CUST-0325,44,Male,Sri Lanka,Mobile,Sports,12,63.21,5.27,44,2.6,1,True,3.8,Loyal
+CUST-0326,18,Female,Sri Lanka,Mobile,Home & Living,3,559.56,186.52,340,4.3,4,False,1.4,At Risk
+CUST-0327,63,Female,Sri Lanka,Mobile,Home & Living,5,353.63,70.73,363,2.4,3,True,4.4,Lost
+CUST-0328,20,Female,India,Mobile,Electronics,17,391.92,23.05,203,4.2,4,True,1.8,Regular
+CUST-0329,46,Female,Sri Lanka,Mobile,Fashion,2,790.74,395.37,188,3.5,2,True,0.9,At Risk
+CUST-0330,45,Male,India,Tablet,Fashion,15,209.93,14.0,31,1.2,3,True,4.9,Loyal
+CUST-0331,59,Male,India,Mobile,Fashion,17,554.55,32.62,99,2.4,0,True,0.4,Regular
+CUST-0332,62,Female,Sri Lanka,Desktop,Sports,15,184.8,12.32,143,4.3,2,True,1.0,Regular
+CUST-0333,39,Male,Sri Lanka,Mobile,Home & Living,2,297.23,148.62,5,2.2,2,False,2.8,Regular
+CUST-0334,24,Male,UAE,Mobile,Home & Living,19,487.74,25.67,239,3.6,0,True,3.4,Regular
+CUST-0335,57,Female,UK,Mobile,Fashion,7,1044.01,149.14,65,2.8,3,False,3.3,Potential Loyalist
+CUST-0336,21,Male,Sri Lanka,Mobile,Home & Living,16,58.7,3.67,346,1.7,4,True,1.6,Lost
+CUST-0337,26,Male,Australia,Mobile,Electronics,7,2059.59,294.23,103,3.5,0,True,1.6,Regular
+CUST-0338,46,Male,Sri Lanka,Mobile,Electronics,13,407.14,31.32,350,3.2,1,True,3.8,Lost
+CUST-0339,35,Female,India,Mobile,Home & Living,9,425.32,47.26,212,1.9,2,False,3.6,Regular
+CUST-0340,21,Male,India,Mobile,Fashion,6,203.22,33.87,193,2.6,2,False,5.0,Regular
+CUST-0341,50,Female,Sri Lanka,Mobile,Fashion,9,242.87,26.99,83,4.5,4,False,2.1,Regular
+CUST-0342,64,Male,Sri Lanka,Desktop,Home & Living,14,692.54,49.47,127,1.1,2,True,1.2,Regular
+CUST-0343,39,Male,Sri Lanka,Tablet,Electronics,2,177.45,88.72,298,4.7,2,False,2.0,At Risk
+CUST-0344,33,Female,Sri Lanka,Mobile,Home & Living,15,575.93,38.4,298,3.4,4,True,0.3,Lost
+CUST-0345,25,Male,India,Tablet,Sports,14,290.58,20.76,12,2.6,2,True,1.1,Loyal
+CUST-0346,43,Male,UAE,Mobile,Home & Living,15,964.63,64.31,151,1.8,1,False,3.8,Regular
+CUST-0347,53,Male,UAE,Desktop,Fashion,13,991.06,76.24,64,2.2,3,False,1.7,Potential Loyalist
+CUST-0348,33,Female,Sri Lanka,Mobile,Fashion,13,626.94,48.23,34,1.8,4,True,1.6,Loyal
+CUST-0349,36,Male,Sri Lanka,Desktop,Fashion,15,798.46,53.23,9,3.2,1,True,3.7,Champion
+CUST-0350,21,Female,Sri Lanka,Mobile,Electronics,10,108.46,10.85,95,5.0,2,True,3.8,Regular
+CUST-0351,36,Male,India,Tablet,Fashion,10,607.85,60.79,316,3.7,4,True,0.6,Lost
+CUST-0352,43,Male,Sri Lanka,Mobile,Sports,17,277.65,16.33,348,1.8,3,False,3.0,Lost
+CUST-0353,43,Male,India,Mobile,Home & Living,11,136.6,12.42,12,1.6,2,False,3.4,Loyal
+CUST-0354,37,Female,India,Mobile,Home & Living,10,674.64,67.46,296,2.3,0,True,3.3,Lost
+CUST-0355,37,Male,Sri Lanka,Desktop,Fashion,16,126.51,7.91,89,4.7,0,True,0.4,Regular
+CUST-0356,56,Female,Sri Lanka,Desktop,Electronics,4,321.67,80.42,159,4.2,1,False,2.9,Regular
+CUST-0357,38,Female,India,Mobile,Electronics,18,99.91,5.55,162,4.7,3,False,5.0,Regular
+CUST-0358,33,Male,UAE,Tablet,Electronics,1,1165.18,1165.18,148,4.8,2,False,0.4,Regular
+CUST-0359,57,Male,UK,Mobile,Fashion,14,1270.03,90.72,337,3.7,4,True,0.5,Lost
+CUST-0360,61,Male,UAE,Desktop,Electronics,8,388.2,48.52,206,1.5,0,True,2.8,Regular
+CUST-0361,40,Female,Sri Lanka,Desktop,Fashion,3,835.78,278.59,285,1.3,0,False,4.9,At Risk
+CUST-0362,18,Female,Sri Lanka,Mobile,Electronics,11,138.64,12.6,54,2.8,4,True,4.5,Loyal
+CUST-0363,64,Male,Sri Lanka,Mobile,Home & Living,6,432.16,72.03,112,1.5,2,False,0.6,Regular
+CUST-0364,26,Female,India,Desktop,Electronics,19,403.48,21.24,173,4.1,4,True,2.2,Regular
+CUST-0365,60,Female,India,Mobile,Electronics,10,145.52,14.55,115,2.9,2,False,3.3,Regular
+CUST-0366,29,Male,UAE,Mobile,Electronics,11,400.98,36.45,11,1.2,2,True,3.0,Loyal
+CUST-0367,18,Female,India,Tablet,Electronics,15,433.78,28.92,267,4.6,3,False,2.8,Regular
+CUST-0368,54,Male,Sri Lanka,Mobile,Home & Living,13,317.41,24.42,118,2.2,3,True,3.8,Regular
+CUST-0369,45,Male,Sri Lanka,Tablet,Fashion,18,246.21,13.68,313,2.5,4,False,0.8,Lost
+CUST-0370,20,Male,India,Mobile,Home & Living,13,267.39,20.57,217,2.7,1,False,2.3,Regular
+CUST-0371,40,Female,Sri Lanka,Mobile,Home & Living,17,706.58,41.56,169,1.7,0,False,2.0,Regular
+CUST-0372,61,Male,Sri Lanka,Mobile,Sports,17,180.25,10.6,218,1.9,1,False,1.7,Regular
+CUST-0373,60,Female,UAE,Mobile,Fashion,18,1207.35,67.07,16,3.2,2,False,0.4,Champion
+CUST-0374,56,Female,UK,Mobile,Fashion,11,894.54,81.32,268,4.3,1,True,3.4,Regular
+CUST-0375,40,Female,Sri Lanka,Mobile,Home & Living,12,282.05,23.5,86,2.9,1,False,3.4,Regular
+CUST-0376,29,Male,Sri Lanka,Tablet,Home & Living,9,76.5,8.5,332,4.3,0,True,3.1,Lost
+CUST-0377,35,Female,Sri Lanka,Mobile,Electronics,12,800.1,66.67,186,2.8,2,False,1.0,Regular
+CUST-0378,46,Female,Sri Lanka,Mobile,Beauty,6,210.74,35.12,185,1.1,2,False,3.0,Regular
+CUST-0379,26,Male,Sri Lanka,Mobile,Electronics,5,692.45,138.49,42,2.1,2,False,0.4,Loyal
+CUST-0380,20,Male,Sri Lanka,Mobile,Fashion,15,209.63,13.98,111,4.4,4,True,4.2,Regular
+CUST-0381,38,Female,Sri Lanka,Mobile,Electronics,16,477.25,29.83,9,3.2,4,False,3.9,Loyal
+CUST-0382,41,Female,UAE,Mobile,Electronics,10,991.53,99.15,110,2.8,0,True,0.6,Regular
+CUST-0383,31,Female,Sri Lanka,Mobile,Electronics,11,342.91,31.17,25,1.6,4,True,3.4,Loyal
+CUST-0384,44,Female,Sri Lanka,Desktop,Beauty,1,291.41,291.41,249,1.4,2,False,4.8,At Risk
+CUST-0385,30,Male,Sri Lanka,Mobile,Fashion,18,98.73,5.49,66,3.4,4,False,0.4,Regular
+CUST-0386,28,Male,Sri Lanka,Desktop,Home & Living,14,347.92,24.85,45,1.9,0,False,3.1,Loyal
+CUST-0387,35,Male,Sri Lanka,Desktop,Beauty,1,288.35,288.35,180,4.5,0,False,3.3,Regular
+CUST-0388,30,Female,Sri Lanka,Desktop,Home & Living,16,501.72,31.36,173,1.5,3,False,2.2,Regular
+CUST-0389,18,Male,Sri Lanka,Mobile,Fashion,11,299.37,27.22,352,2.4,2,True,3.3,Lost
+CUST-0390,62,Male,Sri Lanka,Mobile,Home & Living,15,82.52,5.5,170,2.9,3,True,3.7,Regular
+CUST-0391,43,Male,Sri Lanka,Mobile,Home & Living,17,126.18,7.42,101,4.6,3,False,1.4,Regular
+CUST-0392,28,Female,Sri Lanka,Mobile,Fashion,13,557.37,42.87,322,4.8,4,True,3.1,Lost
+CUST-0393,41,Male,India,Mobile,Fashion,4,657.57,164.39,126,3.3,0,False,4.0,Regular
+CUST-0394,26,Female,India,Mobile,Fashion,2,161.92,80.96,360,2.0,1,False,2.9,At Risk
+CUST-0395,60,Male,Sri Lanka,Mobile,Home & Living,18,163.37,9.08,244,2.4,3,False,4.0,Regular
+CUST-0396,32,Female,UK,Mobile,Beauty,5,1876.52,375.3,146,4.5,4,False,3.6,Regular
+CUST-0397,20,Female,Sri Lanka,Mobile,Electronics,9,190.94,21.22,267,1.9,4,True,2.1,Regular
+CUST-0398,26,Female,Sri Lanka,Desktop,Sports,7,338.67,48.38,341,4.7,1,False,3.5,Lost
+CUST-0399,34,Female,Australia,Mobile,Fashion,7,2050.67,292.95,70,2.5,2,False,3.7,Potential Loyalist
+CUST-0400,36,Male,Sri Lanka,Mobile,Sports,9,702.66,78.07,217,2.3,2,True,4.8,Regular
+CUST-0401,42,Male,Sri Lanka,Tablet,Sports,19,225.36,11.86,220,3.4,2,True,4.3,Regular
+CUST-0402,53,Female,UK,Mobile,Fashion,6,1647.6,274.6,337,3.7,2,True,1.6,Lost
+CUST-0403,31,Female,UAE,Mobile,Sports,7,441.51,63.07,328,4.5,2,False,3.0,Lost
+CUST-0404,21,Female,Sri Lanka,Desktop,Electronics,13,434.35,33.41,283,4.8,3,False,3.4,Lost
+CUST-0405,53,Male,India,Mobile,Beauty,17,276.51,16.27,48,4.3,3,False,2.3,Loyal
+CUST-0406,48,Male,UAE,Mobile,Home & Living,18,640.56,35.59,206,2.3,2,False,1.4,Regular
+CUST-0407,30,Male,Sri Lanka,Mobile,Fashion,17,561.27,33.02,34,2.5,3,True,0.8,Loyal
+CUST-0408,48,Male,Sri Lanka,Mobile,Home & Living,14,431.78,30.84,310,2.9,4,False,2.1,Lost
+CUST-0409,39,Male,Sri Lanka,Mobile,Beauty,17,568.7,33.45,336,2.0,1,False,3.7,Lost
+CUST-0410,22,Male,Sri Lanka,Mobile,Electronics,19,42.11,2.22,201,2.7,0,False,2.6,Regular
+CUST-0411,46,Female,Sri Lanka,Mobile,Fashion,18,109.68,6.09,97,3.8,3,True,1.9,Regular
+CUST-0412,59,Female,India,Mobile,Electronics,6,64.67,10.78,290,1.2,1,False,0.4,Lost
+CUST-0413,54,Male,Sri Lanka,Desktop,Fashion,17,756.91,44.52,182,1.0,1,True,4.0,Regular
+CUST-0414,57,Male,Sri Lanka,Mobile,Home & Living,4,762.25,190.56,52,4.5,4,True,0.0,Potential Loyalist
+CUST-0415,23,Male,Sri Lanka,Mobile,Fashion,6,802.6,133.77,182,2.0,2,True,1.1,Regular
+CUST-0416,39,Male,Sri Lanka,Tablet,Electronics,19,611.34,32.18,98,4.4,1,True,1.6,Regular
+CUST-0417,39,Female,Sri Lanka,Desktop,Sports,12,212.35,17.7,114,1.8,3,True,0.9,Regular
+CUST-0418,33,Male,Sri Lanka,Mobile,Electronics,8,611.0,76.38,65,4.3,2,False,4.9,Potential Loyalist
+CUST-0419,32,Female,India,Desktop,Electronics,14,778.01,55.57,327,3.4,1,True,2.5,Lost
+CUST-0420,58,Female,UAE,Desktop,Electronics,6,544.02,90.67,45,1.7,1,True,4.8,Loyal
+CUST-0421,62,Female,UAE,Desktop,Fashion,5,375.98,75.2,55,4.3,4,False,1.0,Loyal
+CUST-0422,58,Male,Sri Lanka,Tablet,Home & Living,18,836.99,46.5,105,2.3,3,True,0.7,Regular
+CUST-0423,38,Female,India,Mobile,Home & Living,10,177.12,17.71,170,3.3,3,False,1.8,Regular
+CUST-0424,63,Male,UAE,Mobile,Electronics,4,873.02,218.25,13,2.4,3,False,1.6,Potential Loyalist
+CUST-0425,60,Male,Sri Lanka,Mobile,Sports,8,177.99,22.25,97,1.4,4,True,1.2,Regular
+CUST-0426,34,Female,UAE,Mobile,Home & Living,8,1069.04,133.63,341,3.2,4,False,1.0,Lost
+CUST-0427,62,Male,Sri Lanka,Mobile,Home & Living,17,278.37,16.37,132,4.8,3,False,0.3,Regular
+CUST-0428,32,Male,Sri Lanka,Mobile,Fashion,14,834.53,59.61,338,4.3,2,False,2.8,Lost
+CUST-0429,20,Male,UAE,Mobile,Sports,3,1574.3,524.77,356,4.8,3,False,2.0,At Risk
+CUST-0430,33,Female,Sri Lanka,Mobile,Electronics,7,459.67,65.67,148,1.7,0,True,3.0,Regular
+CUST-0431,62,Male,Sri Lanka,Mobile,Sports,4,140.75,35.19,2,2.7,0,False,3.5,Regular
+CUST-0432,61,Female,Sri Lanka,Mobile,Home & Living,4,167.99,42.0,234,4.9,4,False,2.8,Regular
+CUST-0433,63,Male,Sri Lanka,Desktop,Beauty,2,683.55,341.77,78,3.3,1,False,2.5,Potential Loyalist
+CUST-0434,29,Female,Sri Lanka,Desktop,Sports,19,447.64,23.56,48,3.3,3,True,3.9,Loyal
+CUST-0435,32,Male,UAE,Mobile,Electronics,5,422.63,84.53,93,2.1,1,True,2.8,Regular
+CUST-0436,52,Female,UK,Mobile,Electronics,10,1052.07,105.21,364,1.4,1,False,0.6,Lost
+CUST-0437,18,Male,Sri Lanka,Mobile,Home & Living,13,541.96,41.69,85,3.5,3,True,0.6,Potential Loyalist
+CUST-0438,25,Female,UAE,Mobile,Fashion,12,881.04,73.42,8,2.1,3,True,4.0,Champion
+CUST-0439,59,Male,Sri Lanka,Mobile,Beauty,18,495.18,27.51,149,1.5,3,False,1.6,Regular
+CUST-0440,61,Female,UAE,Mobile,Electronics,6,1350.6,225.1,242,1.3,2,False,2.6,Regular
+CUST-0441,56,Female,India,Mobile,Sports,12,333.16,27.76,283,2.0,0,True,2.9,Lost
+CUST-0442,57,Female,Sri Lanka,Desktop,Fashion,7,135.04,19.29,213,2.0,0,False,4.3,Regular
+CUST-0443,63,Female,Sri Lanka,Mobile,Sports,12,457.8,38.15,343,4.1,2,False,2.6,Lost
+CUST-0444,21,Male,Sri Lanka,Desktop,Electronics,19,496.55,26.13,251,2.1,0,False,0.6,Regular
+CUST-0445,22,Female,Sri Lanka,Mobile,Fashion,19,91.77,4.83,90,3.1,1,True,0.1,Regular
+CUST-0446,54,Male,Australia,Desktop,Sports,5,593.33,118.67,88,2.4,3,True,2.7,Potential Loyalist
+CUST-0447,30,Female,Sri Lanka,Mobile,Home & Living,15,252.91,16.86,127,3.7,3,True,0.9,Regular
+CUST-0448,21,Male,UAE,Mobile,Fashion,5,1246.07,249.21,341,2.9,4,False,1.0,Lost
+CUST-0449,21,Female,Australia,Desktop,Electronics,10,1393.87,139.39,90,4.3,0,False,4.6,Potential Loyalist
+CUST-0450,52,Female,Sri Lanka,Mobile,Fashion,13,735.09,56.55,58,2.5,1,False,1.1,Loyal
+CUST-0451,27,Male,India,Mobile,Fashion,15,187.14,12.48,83,2.0,1,False,3.2,Regular
+CUST-0452,40,Male,UAE,Mobile,Fashion,3,1333.08,444.36,309,1.7,2,False,1.4,At Risk
+CUST-0453,58,Male,India,Mobile,Fashion,10,271.27,27.13,116,2.2,1,False,0.6,Regular
+CUST-0454,52,Female,Australia,Mobile,Fashion,17,1413.71,83.16,150,1.3,2,False,0.0,Regular
+CUST-0455,48,Male,India,Mobile,Home & Living,16,593.32,37.08,98,4.4,0,False,4.0,Regular
+CUST-0456,33,Female,UK,Mobile,Fashion,4,1189.97,297.49,342,4.5,1,True,2.7,Lost
+CUST-0457,61,Male,Sri Lanka,Mobile,Fashion,15,756.31,50.42,16,3.1,0,False,1.5,Champion
+CUST-0458,53,Female,Sri Lanka,Mobile,Fashion,13,559.19,43.01,249,1.7,3,False,0.0,Regular
+CUST-0459,30,Male,Sri Lanka,Mobile,Home & Living,10,420.19,42.02,128,1.2,0,True,0.9,Regular
+CUST-0460,34,Male,Sri Lanka,Desktop,Electronics,8,146.5,18.31,63,2.2,1,False,4.5,Regular
+CUST-0461,53,Male,Sri Lanka,Mobile,Beauty,6,397.82,66.3,71,2.3,4,True,4.7,Potential Loyalist
+CUST-0462,42,Female,Sri Lanka,Tablet,Beauty,18,146.07,8.12,57,2.1,0,True,2.9,Loyal
+CUST-0463,42,Male,Sri Lanka,Mobile,Electronics,12,361.33,30.11,184,4.9,2,True,4.0,Regular
+CUST-0464,36,Male,India,Desktop,Electronics,10,565.66,56.57,276,4.2,2,False,3.5,Lost
+CUST-0465,35,Male,UAE,Mobile,Home & Living,17,1090.63,64.15,197,1.2,3,True,2.7,Regular
+CUST-0466,59,Female,India,Tablet,Sports,17,580.07,34.12,203,1.7,0,True,1.2,Regular
+CUST-0467,52,Female,Sri Lanka,Mobile,Electronics,12,331.75,27.65,213,1.9,0,True,0.9,Regular
+CUST-0468,35,Female,Sri Lanka,Desktop,Fashion,18,116.48,6.47,82,4.5,1,True,2.3,Regular
+CUST-0469,26,Male,Sri Lanka,Mobile,Fashion,3,790.66,263.55,220,3.8,3,False,0.8,At Risk
+CUST-0470,40,Male,Sri Lanka,Mobile,Electronics,4,251.41,62.85,217,2.4,0,False,3.6,Regular
+CUST-0471,29,Female,Sri Lanka,Mobile,Home & Living,15,653.95,43.6,122,4.1,0,False,0.4,Regular
+CUST-0472,55,Female,India,Tablet,Fashion,2,294.05,147.03,78,4.3,4,True,0.7,Regular
+CUST-0473,29,Male,Australia,Mobile,Electronics,13,845.01,65.0,4,1.4,0,False,3.6,Champion
+CUST-0474,36,Male,Sri Lanka,Mobile,Electronics,3,783.67,261.22,357,1.3,2,False,3.9,At Risk
+CUST-0475,30,Female,UK,Mobile,Sports,8,1366.99,170.87,337,3.8,0,True,0.9,Lost
+CUST-0476,64,Female,UK,Mobile,Electronics,12,1956.16,163.01,84,4.4,4,False,3.0,Potential Loyalist
+CUST-0477,57,Male,UK,Mobile,Home & Living,3,1340.1,446.7,5,3.1,4,False,2.6,Potential Loyalist
+CUST-0478,62,Male,Sri Lanka,Mobile,Fashion,9,240.23,26.69,20,2.3,1,False,1.5,Loyal
+CUST-0479,40,Female,Sri Lanka,Mobile,Electronics,2,732.95,366.48,340,1.5,3,False,3.8,At Risk
+CUST-0480,64,Female,Sri Lanka,Mobile,Fashion,5,650.45,130.09,320,3.2,1,False,1.1,Lost
+CUST-0481,52,Female,Sri Lanka,Mobile,Sports,13,437.34,33.64,315,4.6,3,False,3.1,Lost
+CUST-0482,62,Female,Sri Lanka,Mobile,Home & Living,10,281.95,28.2,187,2.5,3,False,3.6,Regular
+CUST-0483,46,Male,Sri Lanka,Desktop,Beauty,7,213.38,30.48,3,4.2,4,True,3.5,Loyal
+CUST-0484,56,Male,UAE,Tablet,Fashion,4,1660.06,415.01,338,4.5,2,True,3.8,Lost
+CUST-0485,20,Female,UAE,Mobile,Fashion,12,431.86,35.99,69,4.4,1,False,3.2,Potential Loyalist
+CUST-0486,38,Female,Sri Lanka,Mobile,Home & Living,17,929.4,54.67,218,3.7,4,True,0.3,Regular
+CUST-0487,33,Male,Sri Lanka,Mobile,Sports,15,576.16,38.41,208,2.8,4,False,2.5,Regular
+CUST-0488,63,Female,India,Tablet,Home & Living,1,320.3,320.3,320,2.3,2,True,3.6,At Risk
+CUST-0489,48,Female,India,Desktop,Electronics,9,372.5,41.39,154,4.0,3,True,0.3,Regular
+CUST-0490,46,Female,India,Mobile,Home & Living,6,76.44,12.74,225,3.2,0,True,0.1,Regular
+CUST-0491,45,Male,UAE,Mobile,Home & Living,5,1377.15,275.43,42,2.4,2,True,3.8,Loyal
+CUST-0492,27,Male,India,Mobile,Electronics,3,320.05,106.68,314,3.5,1,False,4.0,At Risk
+CUST-0493,56,Female,India,Tablet,Electronics,1,254.52,254.52,117,1.1,0,False,0.9,Regular
+CUST-0494,62,Female,Sri Lanka,Tablet,Home & Living,10,230.41,23.04,28,1.9,2,True,0.8,Loyal
+CUST-0495,18,Male,India,Desktop,Fashion,11,330.39,30.04,75,2.2,0,False,1.3,Potential Loyalist
+CUST-0496,43,Male,UK,Mobile,Beauty,2,2233.67,1116.84,132,3.2,4,False,1.5,Regular
+CUST-0497,47,Female,Sri Lanka,Mobile,Electronics,16,153.03,9.56,65,1.4,2,False,1.0,Regular
+CUST-0498,21,Female,Sri Lanka,Tablet,Home & Living,18,566.09,31.45,22,1.9,3,False,1.3,Champion
+CUST-0499,34,Male,Sri Lanka,Desktop,Electronics,9,462.77,51.42,49,1.7,3,False,3.4,Loyal
+CUST-0500,64,Female,Sri Lanka,Desktop,Home & Living,9,285.04,31.67,229,4.3,3,False,2.2,Regular
+CUST-0501,59,Male,Sri Lanka,Mobile,Electronics,5,868.6,173.72,137,3.5,3,True,4.6,Regular
+CUST-0502,42,Female,India,Mobile,Sports,15,560.14,37.34,82,2.8,0,True,3.3,Potential Loyalist
+CUST-0503,59,Female,Sri Lanka,Mobile,Sports,18,73.03,4.06,20,4.3,0,True,2.1,Loyal
+CUST-0504,54,Female,India,Mobile,Electronics,5,536.09,107.22,45,4.9,0,True,1.4,Loyal
+CUST-0505,47,Male,UAE,Mobile,Electronics,3,819.74,273.25,25,3.8,3,True,0.1,Potential Loyalist
+CUST-0506,48,Female,Sri Lanka,Mobile,Home & Living,18,688.61,38.26,69,2.8,3,False,1.8,Potential Loyalist
+CUST-0507,24,Female,UAE,Mobile,Fashion,3,1196.91,398.97,26,3.5,4,True,4.5,Potential Loyalist
+CUST-0508,19,Female,UAE,Mobile,Sports,18,1194.18,66.34,104,1.1,3,True,1.1,Regular
+CUST-0509,47,Female,UAE,Mobile,Sports,9,434.1,48.23,281,3.7,2,True,0.0,Lost
+CUST-0510,44,Female,Sri Lanka,Mobile,Sports,10,482.46,48.25,188,3.9,2,True,4.9,Regular
+CUST-0511,29,Female,Sri Lanka,Mobile,Electronics,5,392.03,78.41,133,2.0,4,False,0.3,Regular
+CUST-0512,47,Male,UAE,Tablet,Sports,1,1133.44,1133.44,241,3.3,0,False,0.0,At Risk
+CUST-0513,25,Male,India,Desktop,Home & Living,6,126.02,21.0,246,4.8,3,False,0.6,Regular
+CUST-0514,42,Female,Sri Lanka,Desktop,Fashion,9,333.48,37.05,269,4.7,1,False,0.4,Regular
+CUST-0515,36,Female,Australia,Mobile,Sports,12,2064.14,172.01,139,2.2,3,False,3.1,Regular
+CUST-0516,58,Male,UK,Mobile,Electronics,16,774.96,48.44,356,5.0,1,True,1.4,Lost
+CUST-0517,58,Female,Sri Lanka,Mobile,Fashion,19,663.71,34.93,215,5.0,2,False,3.3,Regular
+CUST-0518,18,Female,UAE,Mobile,Fashion,18,1004.06,55.78,87,1.5,0,False,2.0,Potential Loyalist
+CUST-0519,45,Female,UAE,Desktop,Electronics,8,1301.21,162.65,76,4.3,1,False,4.3,Potential Loyalist
+CUST-0520,22,Male,Sri Lanka,Mobile,Fashion,1,147.72,147.72,174,1.1,3,False,1.3,Regular
+CUST-0521,52,Male,UAE,Mobile,Electronics,5,1204.04,240.81,341,2.8,4,False,2.5,Lost
+CUST-0522,58,Female,UAE,Mobile,Home & Living,19,1233.1,64.9,48,1.6,2,False,2.9,Loyal
+CUST-0523,64,Male,Sri Lanka,Mobile,Home & Living,5,507.42,101.48,246,4.5,1,False,1.3,Regular
+CUST-0524,56,Female,Sri Lanka,Tablet,Home & Living,16,848.81,53.05,137,1.4,1,True,3.9,Regular
+CUST-0525,22,Male,Sri Lanka,Mobile,Electronics,18,497.88,27.66,263,2.7,4,False,0.8,Regular
+CUST-0526,31,Male,UAE,Mobile,Home & Living,17,390.7,22.98,186,3.1,3,False,1.7,Regular
+CUST-0527,63,Female,UAE,Mobile,Electronics,9,900.68,100.08,189,3.9,2,False,2.4,Regular
+CUST-0528,27,Female,Sri Lanka,Mobile,Electronics,16,661.03,41.31,253,2.8,0,True,2.7,Regular
+CUST-0529,52,Female,India,Mobile,Sports,4,705.43,176.36,288,2.0,2,True,3.5,Lost
+CUST-0530,37,Male,Sri Lanka,Desktop,Sports,1,358.21,358.21,301,4.0,4,True,4.4,At Risk
+CUST-0531,48,Female,Sri Lanka,Mobile,Electronics,10,661.6,66.16,232,1.9,1,False,4.9,Regular
+CUST-0532,35,Female,Sri Lanka,Mobile,Fashion,9,782.8,86.98,320,1.2,1,True,0.6,Lost
+CUST-0533,48,Male,Sri Lanka,Desktop,Fashion,19,432.09,22.74,101,1.8,4,True,0.1,Regular
+CUST-0534,39,Female,Sri Lanka,Tablet,Electronics,19,520.95,27.42,194,1.4,4,False,0.5,Regular
+CUST-0535,52,Female,Sri Lanka,Tablet,Home & Living,12,184.08,15.34,181,3.9,3,True,3.7,Regular
+CUST-0536,39,Female,Australia,Mobile,Electronics,18,2058.1,114.34,69,2.0,0,False,3.2,Potential Loyalist
+CUST-0537,34,Female,Sri Lanka,Desktop,Fashion,14,444.65,31.76,100,3.3,1,False,1.1,Regular
+CUST-0538,31,Female,Sri Lanka,Mobile,Electronics,14,615.54,43.97,344,1.5,1,True,1.0,Lost
+CUST-0539,28,Male,Australia,Desktop,Electronics,18,809.3,44.96,313,4.8,3,False,2.6,Lost
+CUST-0540,46,Female,Sri Lanka,Tablet,Home & Living,14,396.63,28.33,280,3.7,4,True,4.7,Lost
+CUST-0541,47,Female,Sri Lanka,Mobile,Electronics,5,530.93,106.19,127,2.6,3,True,4.8,Regular
+CUST-0542,42,Female,Sri Lanka,Mobile,Home & Living,3,733.85,244.62,250,4.4,3,False,4.5,At Risk
+CUST-0543,51,Female,UK,Mobile,Electronics,16,1556.1,97.26,41,1.7,1,True,2.8,Loyal
+CUST-0544,33,Male,UK,Mobile,Sports,4,686.84,171.71,255,4.7,2,True,0.6,Regular
+CUST-0545,54,Male,UK,Tablet,Home & Living,2,1446.92,723.46,262,1.4,3,True,4.6,At Risk
+CUST-0546,27,Male,Sri Lanka,Mobile,Fashion,5,565.86,113.17,353,4.4,3,False,2.5,Lost
+CUST-0547,50,Female,Sri Lanka,Mobile,Electronics,17,151.97,8.94,57,1.3,0,True,4.8,Loyal
+CUST-0548,42,Female,Sri Lanka,Mobile,Home & Living,14,603.8,43.13,302,1.1,2,True,2.8,Lost
+CUST-0549,57,Female,India,Mobile,Electronics,17,578.67,34.04,308,3.9,4,False,3.6,Lost
+CUST-0550,22,Male,India,Mobile,Home & Living,13,522.98,40.23,313,2.7,1,True,3.4,Lost
+CUST-0551,42,Male,UK,Desktop,Electronics,7,1266.1,180.87,206,4.0,0,False,1.4,Regular
+CUST-0552,48,Male,Sri Lanka,Desktop,Home & Living,16,750.69,46.92,331,3.8,1,True,2.6,Lost
+CUST-0553,56,Male,Sri Lanka,Tablet,Sports,8,917.61,114.7,354,4.8,3,False,2.7,Lost
+CUST-0554,45,Female,India,Desktop,Fashion,8,524.87,65.61,276,4.7,4,False,4.6,Lost
+CUST-0555,38,Male,Sri Lanka,Mobile,Home & Living,11,641.0,58.27,141,3.1,0,False,3.7,Regular
+CUST-0556,62,Female,India,Mobile,Beauty,8,651.59,81.45,91,3.5,0,True,2.5,Regular
+CUST-0557,59,Male,Sri Lanka,Mobile,Electronics,18,530.52,29.47,145,3.6,4,False,1.0,Regular
+CUST-0558,34,Male,Sri Lanka,Mobile,Sports,16,270.29,16.89,345,3.9,1,True,1.7,Lost
+CUST-0559,22,Male,India,Tablet,Home & Living,11,563.16,51.2,121,3.1,3,False,1.9,Regular
+CUST-0560,33,Male,Australia,Desktop,Fashion,8,1710.46,213.81,179,1.8,4,False,2.4,Regular
+CUST-0561,61,Female,Sri Lanka,Desktop,Home & Living,17,648.59,38.15,23,4.6,0,True,3.4,Champion
+CUST-0562,61,Female,Australia,Desktop,Electronics,3,2161.79,720.6,45,3.2,2,False,3.6,Potential Loyalist
+CUST-0563,55,Male,Sri Lanka,Desktop,Electronics,15,538.48,35.9,357,3.5,3,False,2.4,Lost
+CUST-0564,64,Male,India,Mobile,Electronics,18,417.23,23.18,171,2.7,0,True,3.5,Regular
+CUST-0565,53,Male,Sri Lanka,Mobile,Beauty,7,638.53,91.22,209,4.9,0,False,0.2,Regular
+CUST-0566,53,Female,India,Mobile,Electronics,19,278.52,14.66,344,4.1,3,True,4.3,Lost
+CUST-0567,19,Male,India,Mobile,Electronics,2,403.12,201.56,331,2.9,4,True,5.0,At Risk
+CUST-0568,24,Male,Sri Lanka,Mobile,Electronics,2,608.35,304.18,203,4.7,4,False,4.3,At Risk
+CUST-0569,56,Male,Sri Lanka,Desktop,Electronics,6,580.69,96.78,165,2.3,0,False,2.5,Regular
+CUST-0570,28,Female,Sri Lanka,Mobile,Electronics,1,354.6,354.6,206,2.1,0,False,4.8,At Risk
+CUST-0571,42,Female,Sri Lanka,Mobile,Fashion,4,525.29,131.32,149,3.2,4,False,2.7,Regular
+CUST-0572,53,Female,Sri Lanka,Desktop,Sports,14,912.31,65.16,340,2.5,2,False,3.7,Lost
+CUST-0573,39,Female,Sri Lanka,Mobile,Fashion,1,368.69,368.69,77,4.2,2,False,3.7,Potential Loyalist
+CUST-0574,29,Female,Sri Lanka,Mobile,Electronics,17,724.68,42.63,341,3.4,3,False,2.4,Lost
+CUST-0575,23,Female,Sri Lanka,Desktop,Electronics,13,523.69,40.28,321,1.4,0,True,2.5,Lost
+CUST-0576,55,Female,UAE,Mobile,Electronics,10,976.35,97.64,302,1.7,3,True,3.7,Lost
+CUST-0577,48,Female,Sri Lanka,Desktop,Fashion,9,515.68,57.3,311,2.0,1,False,4.0,Lost
+CUST-0578,28,Male,Sri Lanka,Mobile,Fashion,10,634.05,63.4,57,4.4,1,False,2.1,Loyal
+CUST-0579,43,Male,India,Mobile,Fashion,5,91.1,18.22,290,2.4,2,False,4.5,Lost
+CUST-0580,29,Male,UAE,Desktop,Electronics,1,510.62,510.62,292,2.0,3,False,3.2,At Risk
+CUST-0581,19,Female,Sri Lanka,Mobile,Fashion,17,596.24,35.07,163,2.2,4,False,1.5,Regular
+CUST-0582,27,Male,India,Desktop,Home & Living,15,194.86,12.99,288,2.9,1,True,4.0,Lost
+CUST-0583,56,Female,Sri Lanka,Mobile,Electronics,2,251.37,125.69,129,4.7,4,True,1.7,Regular
+CUST-0584,39,Female,Sri Lanka,Mobile,Home & Living,7,142.82,20.4,211,3.8,4,False,4.4,Regular
+CUST-0585,34,Male,UAE,Mobile,Electronics,8,1039.75,129.97,161,4.4,3,True,2.1,Regular
+CUST-0586,21,Male,Sri Lanka,Desktop,Home & Living,2,157.21,78.61,58,1.5,3,False,3.7,Regular
+CUST-0587,64,Male,UK,Tablet,Fashion,9,940.25,104.47,320,2.2,3,False,2.9,Lost
+CUST-0588,50,Female,Australia,Mobile,Electronics,2,833.49,416.75,349,3.2,3,False,1.6,At Risk
+CUST-0589,21,Female,Sri Lanka,Desktop,Fashion,16,194.84,12.18,230,3.9,4,False,0.7,Regular
+CUST-0590,18,Male,Sri Lanka,Mobile,Home & Living,10,284.29,28.43,34,4.2,0,False,1.5,Loyal
+CUST-0591,22,Male,Sri Lanka,Mobile,Home & Living,16,231.21,14.45,145,3.1,4,False,1.8,Regular
+CUST-0592,48,Female,India,Desktop,Home & Living,8,717.32,89.67,315,1.7,0,False,2.5,Lost
+CUST-0593,42,Female,Sri Lanka,Mobile,Sports,12,662.41,55.2,43,4.1,1,True,1.1,Loyal
+CUST-0594,25,Male,India,Tablet,Fashion,12,136.3,11.36,46,2.5,2,False,0.8,Loyal
+CUST-0595,35,Male,Australia,Mobile,Fashion,9,635.65,70.63,159,2.7,3,False,4.3,Regular
+CUST-0596,34,Male,Sri Lanka,Desktop,Beauty,6,467.11,77.85,331,3.9,0,False,0.4,Lost
+CUST-0597,48,Male,UK,Mobile,Beauty,15,1242.88,82.86,322,2.2,0,False,0.4,Lost
+CUST-0598,51,Female,India,Desktop,Sports,2,327.98,163.99,168,3.8,4,True,1.6,Regular
+CUST-0599,64,Female,Sri Lanka,Tablet,Fashion,13,233.22,17.94,163,3.0,4,False,4.2,Regular
+CUST-0600,48,Male,UAE,Desktop,Home & Living,18,294.86,16.38,253,1.8,3,False,3.8,Regular
+CUST-0601,34,Female,Sri Lanka,Desktop,Electronics,12,396.51,33.04,139,4.7,4,True,1.9,Regular
+CUST-0602,55,Female,UK,Mobile,Electronics,16,1652.25,103.27,340,4.5,2,False,3.2,Lost
+CUST-0603,43,Female,India,Mobile,Sports,19,98.68,5.19,77,1.2,3,False,1.6,Regular
+CUST-0604,31,Male,UAE,Desktop,Beauty,1,393.89,393.89,158,1.6,2,False,1.2,Regular
+CUST-0605,20,Female,UK,Mobile,Fashion,14,1861.17,132.94,177,3.8,2,True,4.8,Regular
+CUST-0606,45,Female,UK,Mobile,Home & Living,1,2011.07,2011.07,199,1.4,1,True,2.1,At Risk
+CUST-0607,46,Male,India,Desktop,Sports,19,588.85,30.99,20,3.9,0,False,1.5,Champion
+CUST-0608,25,Male,Sri Lanka,Mobile,Home & Living,15,68.87,4.59,131,1.3,3,False,4.6,Regular
+CUST-0609,18,Male,Sri Lanka,Mobile,Fashion,17,180.1,10.59,83,2.4,4,False,0.5,Regular
+CUST-0610,20,Male,India,Mobile,Beauty,2,189.72,94.86,251,4.5,0,True,4.5,At Risk
+CUST-0611,18,Female,Sri Lanka,Mobile,Beauty,13,722.88,55.61,109,1.3,3,True,0.8,Regular
+CUST-0612,53,Female,India,Mobile,Electronics,12,561.32,46.78,190,2.1,3,False,1.3,Regular
+CUST-0613,26,Male,India,Mobile,Fashion,3,818.3,272.77,177,4.2,0,False,2.6,Regular
+CUST-0614,26,Male,UK,Mobile,Beauty,1,667.42,667.42,257,2.6,0,False,3.4,At Risk
+CUST-0615,64,Female,UAE,Desktop,Electronics,2,305.99,153.0,74,1.7,0,True,4.9,Potential Loyalist
+CUST-0616,18,Male,Sri Lanka,Mobile,Fashion,1,757.68,757.68,337,1.0,3,False,3.2,At Risk
+CUST-0617,28,Female,Sri Lanka,Desktop,Fashion,9,338.25,37.58,73,4.7,3,True,1.5,Potential Loyalist
+CUST-0618,35,Male,Sri Lanka,Desktop,Electronics,6,206.2,34.37,53,5.0,1,True,2.4,Loyal
+CUST-0619,56,Female,India,Desktop,Sports,3,201.34,67.11,213,3.1,3,True,3.5,At Risk
+CUST-0620,62,Male,India,Mobile,Fashion,19,434.31,22.86,222,4.1,0,True,3.8,Regular
+CUST-0621,23,Female,UK,Mobile,Electronics,10,1920.99,192.1,265,4.9,0,False,0.7,Regular
+CUST-0622,51,Female,UAE,Tablet,Electronics,6,1166.58,194.43,353,2.2,2,False,4.5,Lost
+CUST-0623,36,Female,Sri Lanka,Mobile,Home & Living,9,409.19,45.47,354,1.3,1,False,3.6,Lost
+CUST-0624,23,Female,Sri Lanka,Desktop,Fashion,13,289.61,22.28,51,2.5,2,True,4.8,Loyal
+CUST-0625,61,Female,India,Mobile,Electronics,4,282.91,70.73,61,2.3,3,False,3.0,Regular
+CUST-0626,23,Male,Sri Lanka,Desktop,Fashion,18,470.85,26.16,189,4.2,2,True,3.8,Regular
+CUST-0627,36,Female,UK,Mobile,Electronics,10,585.9,58.59,177,4.7,4,False,1.9,Regular
+CUST-0628,51,Female,UAE,Mobile,Electronics,8,708.6,88.58,169,3.4,2,True,0.1,Regular
+CUST-0629,63,Male,India,Mobile,Home & Living,9,464.02,51.56,113,4.8,1,True,3.8,Regular
+CUST-0630,48,Male,Sri Lanka,Mobile,Fashion,14,167.29,11.95,2,4.3,3,True,0.2,Loyal
+CUST-0631,32,Male,India,Mobile,Electronics,1,747.19,747.19,74,2.6,0,True,3.6,Potential Loyalist
+CUST-0632,28,Male,Sri Lanka,Mobile,Fashion,13,514.18,39.55,287,1.3,2,False,1.8,Lost
+CUST-0633,49,Female,Sri Lanka,Desktop,Sports,16,56.0,3.5,337,2.2,3,False,3.3,Lost
+CUST-0634,45,Male,Sri Lanka,Desktop,Beauty,17,241.09,14.18,56,4.4,4,False,0.3,Loyal
+CUST-0635,59,Female,India,Desktop,Fashion,11,510.55,46.41,2,4.2,0,True,4.4,Champion
+CUST-0636,20,Female,Sri Lanka,Desktop,Fashion,17,333.13,19.6,46,2.8,0,True,0.3,Loyal
+CUST-0637,33,Female,Australia,Desktop,Electronics,9,1045.83,116.2,89,2.6,2,True,3.7,Potential Loyalist
+CUST-0638,48,Female,Sri Lanka,Mobile,Sports,13,572.64,44.05,317,2.4,1,False,1.0,Lost
+CUST-0639,37,Male,Australia,Mobile,Home & Living,17,1548.55,91.09,227,2.8,4,False,1.6,Regular
+CUST-0640,33,Female,Sri Lanka,Mobile,Electronics,4,188.94,47.23,81,4.8,1,True,3.3,Regular
+CUST-0641,34,Female,Sri Lanka,Desktop,Home & Living,9,170.85,18.98,189,1.4,2,False,0.5,Regular
+CUST-0642,34,Male,India,Mobile,Sports,13,461.31,35.49,54,1.7,1,False,3.1,Loyal
+CUST-0643,33,Female,Sri Lanka,Mobile,Home & Living,7,330.12,47.16,176,4.2,3,False,0.6,Regular
+CUST-0644,26,Male,Sri Lanka,Mobile,Fashion,5,587.29,117.46,59,3.7,1,True,0.4,Loyal
+CUST-0645,29,Male,Sri Lanka,Mobile,Electronics,18,319.19,17.73,67,1.7,3,False,2.2,Potential Loyalist
+CUST-0646,21,Female,Sri Lanka,Mobile,Fashion,10,640.01,64.0,184,3.8,0,True,1.1,Regular
+CUST-0647,20,Male,Sri Lanka,Mobile,Home & Living,1,179.62,179.62,346,1.3,1,True,3.5,At Risk
+CUST-0648,21,Male,India,Desktop,Electronics,9,134.94,14.99,294,3.4,0,True,4.9,Lost
+CUST-0649,36,Female,Australia,Tablet,Fashion,17,2061.03,121.24,142,4.6,0,False,3.3,Regular
+CUST-0650,50,Male,India,Desktop,Sports,16,63.65,3.98,112,2.6,4,True,2.7,Regular
+CUST-0651,51,Male,Sri Lanka,Desktop,Beauty,13,106.52,8.19,225,4.5,4,False,4.7,Regular
+CUST-0652,40,Male,UK,Mobile,Fashion,7,1794.26,256.32,113,1.9,3,False,1.4,Regular
+CUST-0653,43,Female,UAE,Desktop,Electronics,1,708.39,708.39,276,1.9,4,True,3.0,At Risk
+CUST-0654,59,Female,UAE,Mobile,Beauty,3,1157.07,385.69,218,3.0,2,False,3.9,At Risk
+CUST-0655,41,Female,UAE,Desktop,Fashion,16,677.93,42.37,147,4.3,2,False,0.2,Regular
+CUST-0656,59,Female,Sri Lanka,Desktop,Electronics,1,222.04,222.04,238,2.7,0,True,3.9,At Risk
+CUST-0657,37,Female,Sri Lanka,Desktop,Electronics,4,867.25,216.81,223,2.0,0,False,2.6,Regular
+CUST-0658,63,Female,UAE,Desktop,Sports,1,399.9,399.9,268,2.4,0,True,1.8,At Risk
+CUST-0659,50,Female,India,Desktop,Home & Living,4,58.08,14.52,125,3.0,2,False,2.0,Regular
+CUST-0660,44,Male,Sri Lanka,Mobile,Fashion,8,494.5,61.81,125,3.1,0,False,0.2,Regular
+CUST-0661,35,Male,UK,Desktop,Electronics,8,1380.61,172.58,25,3.9,2,False,4.5,Loyal
+CUST-0662,56,Male,Sri Lanka,Mobile,Sports,6,582.02,97.0,334,2.3,0,False,0.2,Lost
+CUST-0663,34,Female,India,Tablet,Home & Living,13,882.6,67.89,261,1.4,2,False,3.3,Regular
+CUST-0664,35,Male,UK,Tablet,Sports,4,1327.44,331.86,56,2.3,2,False,4.6,Potential Loyalist
+CUST-0665,40,Male,Sri Lanka,Mobile,Electronics,13,672.26,51.71,98,2.4,4,False,2.6,Regular
+CUST-0666,19,Male,Sri Lanka,Desktop,Home & Living,11,73.16,6.65,59,4.2,3,False,2.4,Loyal
+CUST-0667,40,Male,India,Desktop,Home & Living,17,586.94,34.53,262,2.1,4,False,1.7,Regular
+CUST-0668,64,Male,UAE,Desktop,Electronics,4,962.45,240.61,353,4.9,4,False,0.9,Lost
+CUST-0669,57,Male,India,Desktop,Home & Living,18,466.4,25.91,316,2.2,0,False,0.7,Lost
+CUST-0670,32,Male,UK,Mobile,Beauty,13,1283.33,98.72,164,2.1,4,False,3.2,Regular
+CUST-0671,56,Female,Sri Lanka,Mobile,Fashion,4,461.82,115.45,95,4.4,4,False,1.4,Regular
+CUST-0672,54,Male,India,Mobile,Beauty,2,554.5,277.25,333,1.2,3,True,3.7,At Risk
+CUST-0673,55,Female,UK,Mobile,Electronics,19,1156.13,60.85,264,1.7,2,False,0.4,Regular
+CUST-0674,43,Male,India,Mobile,Sports,14,474.85,33.92,300,1.7,1,False,1.9,Lost
+CUST-0675,61,Female,Sri Lanka,Mobile,Fashion,4,639.77,159.94,137,4.3,3,False,3.3,Regular
+CUST-0676,23,Female,Australia,Mobile,Home & Living,16,435.75,27.23,119,4.7,4,False,1.4,Regular
+CUST-0677,30,Male,Sri Lanka,Desktop,Fashion,1,393.43,393.43,5,2.3,1,False,4.5,Potential Loyalist
+CUST-0678,23,Female,India,Mobile,Electronics,15,835.61,55.71,174,2.6,4,False,2.7,Regular
+CUST-0679,59,Female,Sri Lanka,Desktop,Electronics,3,511.26,170.42,313,1.9,0,True,4.9,At Risk
+CUST-0680,22,Female,Sri Lanka,Mobile,Home & Living,18,532.28,29.57,355,2.0,0,False,2.3,Lost
+CUST-0681,19,Male,Sri Lanka,Tablet,Home & Living,11,767.69,69.79,18,2.5,1,False,4.6,Champion
+CUST-0682,21,Female,Sri Lanka,Mobile,Electronics,18,225.49,12.53,166,3.1,0,False,4.2,Regular
+CUST-0683,52,Male,Sri Lanka,Mobile,Sports,2,107.67,53.84,205,3.5,2,True,4.6,At Risk
+CUST-0684,58,Female,Sri Lanka,Mobile,Home & Living,19,676.24,35.59,194,3.3,4,False,2.0,Regular
+CUST-0685,61,Female,Sri Lanka,Mobile,Electronics,12,290.44,24.2,146,4.9,0,False,0.2,Regular
+CUST-0686,34,Male,UK,Mobile,Fashion,18,1281.58,71.2,4,2.6,1,False,4.4,Champion
+CUST-0687,52,Female,Sri Lanka,Mobile,Electronics,15,343.05,22.87,318,1.6,0,True,3.5,Lost
+CUST-0688,55,Male,Sri Lanka,Mobile,Fashion,3,250.77,83.59,307,4.1,4,True,1.5,At Risk
+CUST-0689,40,Male,Sri Lanka,Mobile,Home & Living,6,715.09,119.18,15,1.2,0,False,2.2,Loyal
+CUST-0690,55,Male,Sri Lanka,Desktop,Home & Living,19,540.63,28.45,67,4.4,2,True,0.5,Potential Loyalist
+CUST-0691,62,Male,UAE,Tablet,Fashion,1,292.67,292.67,127,2.4,4,False,1.8,Regular
+CUST-0692,58,Male,India,Mobile,Electronics,12,399.08,33.26,172,3.9,2,False,0.3,Regular
+CUST-0693,55,Female,India,Desktop,Sports,2,515.34,257.67,327,1.6,1,False,1.3,At Risk
+CUST-0694,46,Female,Australia,Mobile,Beauty,19,624.46,32.87,222,3.5,2,False,0.8,Regular
+CUST-0695,58,Male,UK,Desktop,Fashion,5,1383.0,276.6,91,2.8,3,True,4.2,Regular
+CUST-0696,46,Female,Sri Lanka,Mobile,Home & Living,12,589.7,49.14,178,1.5,1,True,1.5,Regular
+CUST-0697,47,Male,UAE,Mobile,Sports,17,835.17,49.13,249,2.6,3,True,3.5,Regular
+CUST-0698,31,Male,Sri Lanka,Mobile,Sports,3,532.19,177.4,128,4.1,1,True,3.6,Regular
+CUST-0699,20,Male,Sri Lanka,Mobile,Sports,9,438.76,48.75,162,4.3,4,False,0.3,Regular
+CUST-0700,59,Male,India,Desktop,Fashion,14,784.07,56.01,344,4.4,1,True,2.3,Lost
+CUST-0701,32,Female,UK,Mobile,Electronics,5,1750.35,350.07,35,2.9,3,True,0.9,Loyal
+CUST-0702,30,Female,Australia,Desktop,Electronics,8,927.35,115.92,86,3.2,3,False,0.8,Potential Loyalist
+CUST-0703,19,Male,Australia,Mobile,Home & Living,17,883.77,51.99,343,2.7,1,True,1.7,Lost
+CUST-0704,51,Female,Sri Lanka,Desktop,Electronics,10,447.15,44.71,215,2.4,3,True,3.4,Regular
+CUST-0705,48,Male,India,Desktop,Fashion,13,217.24,16.71,254,3.2,1,False,0.4,Regular
+CUST-0706,18,Female,Sri Lanka,Mobile,Home & Living,12,626.37,52.2,72,4.8,3,True,2.5,Potential Loyalist
+CUST-0707,31,Male,UAE,Mobile,Home & Living,10,1325.05,132.5,278,2.3,1,True,0.9,Lost
+CUST-0708,40,Female,India,Desktop,Electronics,9,112.36,12.48,123,4.7,4,False,2.8,Regular
+CUST-0709,22,Female,India,Desktop,Sports,4,157.11,39.28,93,3.2,1,False,2.0,Regular
+CUST-0710,22,Female,Sri Lanka,Mobile,Electronics,15,250.26,16.68,307,3.7,3,False,4.0,Lost
+CUST-0711,51,Female,Sri Lanka,Mobile,Fashion,16,361.86,22.62,19,1.5,0,True,1.8,Loyal
+CUST-0712,52,Male,Sri Lanka,Tablet,Electronics,18,452.54,25.14,311,3.6,0,True,3.7,Lost
+CUST-0713,64,Male,Sri Lanka,Mobile,Beauty,19,146.51,7.71,312,5.0,0,False,1.8,Lost
+CUST-0714,54,Male,UK,Mobile,Home & Living,16,933.33,58.33,205,2.2,2,True,4.7,Regular
+CUST-0715,54,Female,Sri Lanka,Desktop,Beauty,1,309.95,309.95,34,4.5,3,False,4.5,Potential Loyalist
+CUST-0716,37,Female,UAE,Mobile,Electronics,15,1034.06,68.94,298,4.7,4,True,4.5,Lost
+CUST-0717,42,Male,Sri Lanka,Mobile,Fashion,6,115.74,19.29,344,2.8,0,True,2.2,Lost
+CUST-0718,22,Female,Sri Lanka,Mobile,Fashion,3,94.17,31.39,114,3.6,1,True,3.3,Regular
+CUST-0719,20,Male,Sri Lanka,Tablet,Beauty,18,571.65,31.76,154,1.4,0,False,4.0,Regular
+CUST-0720,29,Male,Sri Lanka,Mobile,Fashion,10,704.3,70.43,357,3.4,3,True,0.3,Lost
+CUST-0721,53,Male,India,Desktop,Electronics,17,414.68,24.39,353,1.7,0,False,4.1,Lost
+CUST-0722,29,Male,UAE,Tablet,Electronics,12,1111.34,92.61,20,3.8,3,False,4.2,Champion
+CUST-0723,57,Male,UAE,Desktop,Electronics,13,612.67,47.13,137,3.1,4,True,0.9,Regular
+CUST-0724,20,Male,Sri Lanka,Desktop,Sports,13,903.2,69.48,323,2.6,2,False,4.3,Lost
+CUST-0725,42,Male,Sri Lanka,Desktop,Home & Living,14,221.88,15.85,339,3.7,3,False,0.6,Lost
+CUST-0726,31,Male,Sri Lanka,Mobile,Home & Living,4,558.46,139.62,17,2.9,0,True,0.6,Potential Loyalist
+CUST-0727,50,Female,Sri Lanka,Desktop,Sports,12,756.33,63.03,108,2.7,2,False,3.8,Regular
+CUST-0728,60,Male,UAE,Desktop,Sports,16,772.37,48.27,134,3.5,3,False,3.9,Regular
+CUST-0729,18,Female,India,Mobile,Electronics,15,575.58,38.37,242,2.6,1,False,0.8,Regular
+CUST-0730,62,Male,Sri Lanka,Mobile,Fashion,17,90.33,5.31,92,3.7,3,False,0.5,Regular
+CUST-0731,41,Female,India,Tablet,Electronics,9,484.54,53.84,164,3.4,2,False,1.8,Regular
+CUST-0732,62,Male,Sri Lanka,Desktop,Fashion,6,254.29,42.38,53,1.3,3,False,4.9,Loyal
+CUST-0733,44,Male,Sri Lanka,Mobile,Fashion,8,88.4,11.05,208,4.0,4,False,4.5,Regular
+CUST-0734,53,Female,Sri Lanka,Mobile,Electronics,13,529.58,40.74,257,1.1,2,True,2.5,Regular
+CUST-0735,20,Male,Sri Lanka,Mobile,Fashion,15,493.74,32.92,283,1.8,0,True,2.9,Lost
+CUST-0736,25,Female,Sri Lanka,Mobile,Fashion,18,247.54,13.75,344,3.5,2,False,0.7,Lost
+CUST-0737,41,Male,India,Tablet,Beauty,13,345.25,26.56,182,4.2,2,True,1.5,Regular
+CUST-0738,23,Male,India,Mobile,Home & Living,16,65.4,4.09,301,4.6,2,True,3.3,Lost
+CUST-0739,46,Male,India,Mobile,Electronics,9,228.35,25.37,164,3.9,3,False,0.1,Regular
+CUST-0740,57,Female,UK,Desktop,Electronics,1,2277.22,2277.22,68,2.7,0,True,2.1,Potential Loyalist
+CUST-0741,33,Female,Sri Lanka,Tablet,Beauty,6,132.05,22.01,60,4.7,4,False,2.3,Loyal
+CUST-0742,22,Male,UK,Mobile,Fashion,18,1014.91,56.38,15,4.4,2,False,3.3,Champion
+CUST-0743,25,Female,Sri Lanka,Mobile,Fashion,8,755.24,94.41,143,1.1,0,False,0.8,Regular
+CUST-0744,21,Female,Sri Lanka,Tablet,Home & Living,1,621.21,621.21,197,1.5,2,True,4.1,At Risk
+CUST-0745,29,Male,UAE,Mobile,Home & Living,13,1379.81,106.14,49,2.7,1,True,3.0,Loyal
+CUST-0746,58,Male,UAE,Mobile,Electronics,11,1262.75,114.8,260,4.6,2,False,2.2,Regular
+CUST-0747,19,Male,Sri Lanka,Mobile,Electronics,6,856.29,142.72,338,3.6,0,True,3.8,Lost
+CUST-0748,48,Female,UK,Mobile,Sports,2,1332.21,666.11,325,3.2,2,True,2.0,At Risk
+CUST-0749,62,Male,UK,Mobile,Fashion,9,1225.5,136.17,65,3.6,1,False,4.1,Potential Loyalist
+CUST-0750,39,Male,UK,Desktop,Beauty,10,1006.89,100.69,47,2.3,4,True,1.2,Loyal
+CUST-0751,43,Female,Australia,Mobile,Home & Living,1,594.5,594.5,220,3.0,2,False,4.0,At Risk
+CUST-0752,56,Female,Sri Lanka,Mobile,Sports,10,355.82,35.58,166,2.6,2,False,2.3,Regular
+CUST-0753,43,Male,India,Desktop,Home & Living,5,375.63,75.13,98,2.2,0,True,1.0,Regular
+CUST-0754,61,Female,Sri Lanka,Mobile,Fashion,4,333.48,83.37,144,4.8,1,False,0.2,Regular
+CUST-0755,31,Female,Sri Lanka,Mobile,Electronics,15,615.96,41.06,210,4.2,3,False,2.7,Regular
+CUST-0756,33,Male,Sri Lanka,Mobile,Beauty,17,502.14,29.54,87,1.0,4,False,2.0,Potential Loyalist
+CUST-0757,21,Male,India,Desktop,Electronics,7,246.88,35.27,300,1.1,0,True,2.6,Lost
+CUST-0758,24,Male,India,Mobile,Home & Living,3,396.84,132.28,233,4.3,0,False,4.5,At Risk
+CUST-0759,47,Female,UK,Mobile,Sports,12,1333.91,111.16,250,4.3,2,False,2.6,Regular
+CUST-0760,42,Male,India,Desktop,Home & Living,2,499.11,249.56,225,4.8,3,False,1.1,At Risk
+CUST-0761,28,Female,Sri Lanka,Mobile,Fashion,8,596.36,74.55,328,2.1,3,True,2.1,Lost
+CUST-0762,40,Male,Sri Lanka,Mobile,Electronics,19,182.72,9.62,308,4.0,4,True,3.0,Lost
+CUST-0763,34,Female,Sri Lanka,Mobile,Fashion,10,680.28,68.03,102,2.3,0,False,0.6,Regular
+CUST-0764,43,Male,UAE,Mobile,Sports,5,326.86,65.37,46,3.2,4,False,0.2,Loyal
+CUST-0765,33,Female,India,Tablet,Fashion,8,247.2,30.9,362,4.2,3,False,2.8,Lost
+CUST-0766,59,Male,Sri Lanka,Desktop,Fashion,5,137.36,27.47,160,1.6,3,True,2.5,Regular
+CUST-0767,46,Female,Sri Lanka,Desktop,Fashion,6,416.28,69.38,50,3.2,3,False,0.2,Loyal
+CUST-0768,24,Male,Sri Lanka,Mobile,Sports,14,717.23,51.23,33,3.8,4,True,2.3,Loyal
+CUST-0769,39,Female,Sri Lanka,Mobile,Fashion,6,714.5,119.08,203,2.5,4,True,1.7,Regular
+CUST-0770,55,Male,Sri Lanka,Mobile,Electronics,7,699.72,99.96,333,3.3,4,False,4.3,Lost
+CUST-0771,19,Male,Sri Lanka,Mobile,Electronics,19,602.22,31.7,254,2.8,4,False,2.5,Regular
+CUST-0772,61,Female,Sri Lanka,Mobile,Sports,5,657.27,131.45,220,1.4,2,False,3.1,Regular
+CUST-0773,38,Female,Sri Lanka,Mobile,Electronics,18,553.28,30.74,333,1.9,1,False,0.6,Lost
+CUST-0774,64,Female,Sri Lanka,Mobile,Home & Living,17,247.24,14.54,345,1.1,3,False,3.5,Lost
+CUST-0775,21,Female,Sri Lanka,Mobile,Electronics,12,145.49,12.12,9,3.0,0,False,1.8,Loyal
+CUST-0776,21,Male,UK,Desktop,Fashion,14,1487.92,106.28,136,1.4,1,True,0.1,Regular
+CUST-0777,57,Female,UAE,Desktop,Electronics,12,462.29,38.52,147,1.4,0,False,4.1,Regular
+CUST-0778,40,Male,Sri Lanka,Mobile,Home & Living,11,656.41,59.67,356,3.9,1,True,4.5,Lost
+CUST-0779,61,Female,Sri Lanka,Mobile,Sports,3,317.12,105.71,343,2.2,2,False,1.2,At Risk
+CUST-0780,46,Female,India,Mobile,Electronics,6,581.45,96.91,68,1.1,4,True,3.9,Potential Loyalist
+CUST-0781,26,Male,Sri Lanka,Desktop,Fashion,17,793.72,46.69,247,1.7,2,False,3.0,Regular
+CUST-0782,37,Male,Sri Lanka,Mobile,Sports,13,603.19,46.4,173,4.0,0,False,3.1,Regular
+CUST-0783,31,Male,Sri Lanka,Desktop,Fashion,17,556.81,32.75,179,3.7,3,True,2.6,Regular
+CUST-0784,57,Male,Sri Lanka,Mobile,Home & Living,5,611.52,122.3,61,3.8,1,False,2.0,Potential Loyalist
+CUST-0785,40,Male,Sri Lanka,Desktop,Home & Living,17,621.52,36.56,269,1.4,2,False,1.5,Regular
+CUST-0786,45,Male,India,Mobile,Electronics,10,320.79,32.08,226,3.3,4,True,1.2,Regular
+CUST-0787,37,Male,India,Mobile,Beauty,17,371.67,21.86,10,4.9,4,True,2.3,Loyal
+CUST-0788,38,Female,Sri Lanka,Mobile,Sports,2,895.65,447.82,304,3.2,1,False,1.5,At Risk
+CUST-0789,55,Female,Sri Lanka,Desktop,Home & Living,3,317.65,105.88,53,4.2,3,True,4.1,Potential Loyalist
+CUST-0790,64,Female,Sri Lanka,Mobile,Fashion,17,763.04,44.88,165,1.4,2,False,3.9,Regular
+CUST-0791,50,Male,UAE,Mobile,Electronics,13,657.81,50.6,193,2.8,4,True,4.9,Regular
+CUST-0792,41,Male,Sri Lanka,Mobile,Electronics,10,111.62,11.16,111,1.5,3,True,4.7,Regular
+CUST-0793,23,Female,Sri Lanka,Desktop,Sports,10,256.68,25.67,2,4.7,4,True,3.6,Loyal
+CUST-0794,29,Male,UK,Mobile,Home & Living,1,1250.6,1250.6,344,3.4,2,False,1.3,At Risk
+CUST-0795,56,Female,Sri Lanka,Desktop,Electronics,13,374.93,28.84,346,3.8,3,False,3.4,Lost
+CUST-0796,63,Female,India,Mobile,Fashion,18,722.83,40.16,27,3.5,3,False,0.2,Champion
+CUST-0797,20,Female,Sri Lanka,Mobile,Fashion,5,415.46,83.09,322,4.1,1,True,2.5,Lost
+CUST-0798,59,Male,Sri Lanka,Mobile,Beauty,5,295.26,59.05,275,2.3,0,False,4.3,Lost
+CUST-0799,62,Male,Sri Lanka,Mobile,Home & Living,5,205.61,41.12,62,1.3,4,False,3.0,Regular
+CUST-0800,20,Male,UK,Mobile,Electronics,17,1188.3,69.9,137,3.9,2,True,4.9,Regular
+CUST-0801,53,Female,UAE,Mobile,Fashion,6,1098.4,183.07,140,3.2,2,False,4.4,Regular
+CUST-0802,31,Female,Sri Lanka,Tablet,Electronics,18,115.66,6.43,86,4.2,3,False,4.0,Regular
+CUST-0803,49,Male,Sri Lanka,Mobile,Electronics,3,336.04,112.01,168,4.2,3,False,2.7,Regular
+CUST-0804,60,Female,Sri Lanka,Tablet,Electronics,6,344.69,57.45,219,3.9,1,False,1.1,Regular
+CUST-0805,60,Female,Sri Lanka,Mobile,Fashion,12,484.56,40.38,13,4.4,3,False,2.4,Loyal
+CUST-0806,31,Male,Sri Lanka,Mobile,Fashion,15,75.35,5.02,30,2.3,3,False,1.3,Loyal
+CUST-0807,32,Male,Sri Lanka,Mobile,Beauty,16,329.73,20.61,211,2.2,4,True,1.1,Regular
+CUST-0808,33,Male,India,Mobile,Electronics,9,701.98,78.0,48,3.2,3,False,4.7,Loyal
+CUST-0809,27,Male,UAE,Desktop,Fashion,4,1209.81,302.45,42,3.5,1,False,2.7,Potential Loyalist
+CUST-0810,22,Male,India,Desktop,Sports,16,543.89,33.99,36,4.2,4,False,3.7,Loyal
+CUST-0811,19,Female,Sri Lanka,Desktop,Home & Living,11,157.49,14.32,293,2.4,2,False,3.0,Lost
+CUST-0812,34,Male,Sri Lanka,Tablet,Fashion,18,331.62,18.42,272,3.5,1,True,4.9,Lost
+CUST-0813,31,Female,UAE,Tablet,Fashion,15,784.16,52.28,43,3.1,0,False,0.9,Loyal
+CUST-0814,63,Female,India,Mobile,Sports,9,630.13,70.01,218,2.0,2,False,3.3,Regular
+CUST-0815,28,Female,UK,Mobile,Home & Living,1,1666.27,1666.27,53,4.2,3,True,3.7,Potential Loyalist
+CUST-0816,36,Male,Sri Lanka,Mobile,Home & Living,19,652.43,34.34,66,4.2,1,False,1.0,Potential Loyalist
+CUST-0817,29,Male,Sri Lanka,Mobile,Electronics,11,249.49,22.68,210,1.2,0,False,3.6,Regular
+CUST-0818,24,Male,India,Tablet,Home & Living,10,233.43,23.34,213,4.8,4,True,3.2,Regular
+CUST-0819,44,Female,Sri Lanka,Mobile,Electronics,16,140.66,8.79,259,2.2,3,True,0.1,Regular
+CUST-0820,38,Male,Sri Lanka,Mobile,Fashion,12,429.29,35.77,20,4.0,1,False,3.2,Loyal
+CUST-0821,55,Female,UAE,Desktop,Sports,7,324.16,46.31,32,2.6,0,True,4.2,Loyal
+CUST-0822,22,Female,Sri Lanka,Desktop,Electronics,11,229.94,20.9,342,3.9,3,False,0.9,Lost
+CUST-0823,40,Female,Sri Lanka,Tablet,Sports,12,72.13,6.01,154,1.5,3,False,1.4,Regular
+CUST-0824,27,Female,Sri Lanka,Mobile,Home & Living,17,841.38,49.49,234,3.6,3,False,4.1,Regular
+CUST-0825,62,Male,Australia,Tablet,Electronics,16,1250.52,78.16,72,1.5,0,False,4.1,Potential Loyalist
+CUST-0826,18,Male,Australia,Mobile,Electronics,15,704.0,46.93,266,1.0,2,True,0.0,Regular
+CUST-0827,57,Male,Sri Lanka,Desktop,Home & Living,15,255.56,17.04,6,4.3,4,True,0.4,Loyal
+CUST-0828,54,Female,Sri Lanka,Mobile,Electronics,14,893.82,63.84,165,4.8,1,False,0.3,Regular
+CUST-0829,35,Female,Australia,Desktop,Electronics,11,1288.05,117.1,29,3.9,0,True,2.5,Champion
+CUST-0830,44,Female,Australia,Mobile,Beauty,13,1208.43,92.96,156,1.7,0,True,4.7,Regular
+CUST-0831,28,Male,Sri Lanka,Mobile,Electronics,9,406.63,45.18,265,1.1,2,True,1.5,Regular
+CUST-0832,35,Female,UAE,Mobile,Fashion,10,873.84,87.38,19,1.5,2,True,4.7,Champion
+CUST-0833,59,Male,Sri Lanka,Mobile,Home & Living,18,445.3,24.74,79,4.4,0,False,1.9,Potential Loyalist
+CUST-0834,43,Male,Sri Lanka,Desktop,Electronics,15,405.61,27.04,11,1.6,0,True,1.7,Loyal
+CUST-0835,47,Male,UAE,Mobile,Beauty,16,576.11,36.01,297,1.1,4,False,0.9,Lost
+CUST-0836,41,Female,Sri Lanka,Desktop,Electronics,8,385.01,48.13,274,2.6,4,False,0.3,Lost
+CUST-0837,30,Male,Sri Lanka,Tablet,Electronics,2,438.28,219.14,335,4.3,2,True,4.3,At Risk
+CUST-0838,45,Male,Sri Lanka,Mobile,Home & Living,2,891.19,445.6,62,2.2,1,True,2.2,Potential Loyalist
+CUST-0839,30,Female,Sri Lanka,Mobile,Beauty,19,489.98,25.79,337,1.2,4,False,3.4,Lost
+CUST-0840,40,Male,Sri Lanka,Mobile,Home & Living,6,525.31,87.55,178,4.2,0,True,2.5,Regular
+CUST-0841,52,Male,Sri Lanka,Mobile,Home & Living,5,450.49,90.1,76,2.0,1,False,1.9,Potential Loyalist
+CUST-0842,20,Male,UK,Desktop,Home & Living,10,1538.95,153.9,233,3.4,0,True,1.1,Regular
+CUST-0843,36,Male,UAE,Mobile,Beauty,13,1205.74,92.75,21,2.7,1,True,2.5,Champion
+CUST-0844,30,Male,Sri Lanka,Mobile,Electronics,13,337.43,25.96,224,2.2,2,True,0.5,Regular
+CUST-0845,31,Male,India,Mobile,Electronics,8,468.28,58.53,307,3.1,0,False,3.4,Lost
+CUST-0846,39,Female,UK,Tablet,Home & Living,14,1799.57,128.54,61,1.6,0,False,0.7,Potential Loyalist
+CUST-0847,38,Female,Sri Lanka,Desktop,Sports,11,117.51,10.68,237,2.8,1,True,0.8,Regular
+CUST-0848,43,Female,Sri Lanka,Mobile,Home & Living,12,130.88,10.91,63,2.9,4,False,3.4,Regular
+CUST-0849,20,Male,Sri Lanka,Desktop,Fashion,4,56.04,14.01,223,3.7,1,False,3.2,Regular
+CUST-0850,54,Female,UK,Desktop,Electronics,12,1042.71,86.89,358,2.1,1,True,3.2,Lost
+CUST-0851,26,Male,UK,Tablet,Beauty,2,1810.1,905.05,8,3.5,4,True,3.8,Potential Loyalist
+CUST-0852,36,Male,Sri Lanka,Mobile,Fashion,14,522.12,37.29,245,2.6,3,True,3.5,Regular
+CUST-0853,37,Female,UK,Desktop,Fashion,8,1471.92,183.99,273,1.3,3,True,1.3,Lost
+CUST-0854,18,Female,India,Tablet,Fashion,3,346.46,115.49,334,4.1,3,True,2.1,At Risk
+CUST-0855,59,Male,Sri Lanka,Mobile,Electronics,4,65.79,16.45,210,2.0,2,False,3.8,Regular
+CUST-0856,21,Female,Sri Lanka,Mobile,Beauty,10,614.35,61.44,246,1.8,2,False,2.9,Regular
+CUST-0857,19,Male,Sri Lanka,Mobile,Sports,1,751.47,751.47,278,1.5,4,True,3.6,At Risk
+CUST-0858,32,Male,UAE,Tablet,Electronics,12,728.57,60.71,81,1.3,2,True,4.5,Potential Loyalist
+CUST-0859,24,Female,India,Desktop,Sports,14,757.1,54.08,127,2.3,4,False,4.7,Regular
+CUST-0860,56,Female,UAE,Mobile,Fashion,8,661.94,82.74,296,4.1,1,True,1.0,Lost
+CUST-0861,40,Male,India,Mobile,Home & Living,1,360.05,360.05,158,2.7,1,False,1.1,Regular
+CUST-0862,43,Male,UAE,Mobile,Sports,16,474.31,29.64,61,1.8,1,False,4.0,Potential Loyalist
+CUST-0863,26,Male,Australia,Mobile,Beauty,4,1731.85,432.96,307,2.6,1,True,4.2,Lost
+CUST-0864,37,Female,Sri Lanka,Mobile,Electronics,16,53.48,3.34,158,2.8,1,False,1.8,Regular
+CUST-0865,49,Female,UK,Mobile,Home & Living,1,554.94,554.94,186,1.9,3,False,3.9,At Risk
+CUST-0866,50,Male,Sri Lanka,Tablet,Home & Living,15,806.66,53.78,45,1.3,4,True,0.4,Loyal
+CUST-0867,37,Male,UAE,Mobile,Fashion,2,700.25,350.12,249,3.0,1,True,4.0,At Risk
+CUST-0868,27,Male,Sri Lanka,Desktop,Home & Living,19,569.56,29.98,134,4.4,3,False,0.5,Regular
+CUST-0869,28,Male,UAE,Mobile,Fashion,15,1069.71,71.31,165,4.4,1,False,4.8,Regular
+CUST-0870,41,Female,India,Desktop,Home & Living,7,335.48,47.93,176,1.9,0,False,2.4,Regular
+CUST-0871,34,Male,UK,Mobile,Electronics,5,1406.18,281.24,295,2.5,3,False,3.8,Lost
+CUST-0872,26,Female,UK,Tablet,Beauty,4,1162.05,290.51,75,3.8,0,True,2.5,Potential Loyalist
+CUST-0873,55,Female,Sri Lanka,Mobile,Electronics,10,674.48,67.45,136,4.7,3,False,0.8,Regular
+CUST-0874,29,Male,UK,Desktop,Beauty,17,1795.28,105.6,258,4.6,0,True,1.6,Regular
+CUST-0875,25,Male,UAE,Mobile,Home & Living,1,1327.7,1327.7,346,3.5,2,True,0.0,At Risk
+CUST-0876,33,Female,UAE,Desktop,Electronics,5,1144.94,228.99,164,2.9,4,False,4.6,Regular
+CUST-0877,25,Female,India,Desktop,Sports,16,417.81,26.11,269,4.0,2,False,4.0,Regular
+CUST-0878,21,Female,India,Tablet,Beauty,4,269.2,67.3,263,1.2,0,True,1.7,Regular
+CUST-0879,31,Male,UAE,Mobile,Fashion,17,309.63,18.21,208,1.9,3,False,4.9,Regular
+CUST-0880,27,Male,Australia,Mobile,Fashion,4,827.27,206.82,116,3.4,4,True,2.4,Regular
+CUST-0881,58,Male,Sri Lanka,Desktop,Home & Living,14,475.19,33.94,147,2.1,2,True,3.3,Regular
+CUST-0882,49,Male,UAE,Tablet,Electronics,2,281.29,140.65,295,3.6,2,False,2.5,At Risk
+CUST-0883,58,Female,UAE,Desktop,Home & Living,9,1456.47,161.83,41,1.2,3,False,3.4,Loyal
+CUST-0884,43,Male,Sri Lanka,Mobile,Sports,5,706.11,141.22,349,1.3,3,False,4.2,Lost
+CUST-0885,32,Male,Sri Lanka,Mobile,Beauty,8,427.48,53.44,252,2.5,2,False,2.8,Regular
+CUST-0886,36,Female,India,Mobile,Fashion,17,712.58,41.92,322,3.0,0,True,2.6,Lost
+CUST-0887,32,Male,Sri Lanka,Desktop,Fashion,8,361.64,45.2,115,2.6,1,True,3.2,Regular
+CUST-0888,64,Male,Sri Lanka,Desktop,Electronics,9,155.69,17.3,65,1.1,3,False,3.6,Regular
+CUST-0889,40,Male,UAE,Mobile,Beauty,3,818.83,272.94,51,2.3,4,False,3.2,Potential Loyalist
+CUST-0890,38,Male,UAE,Mobile,Home & Living,15,1119.88,74.66,322,4.6,4,True,2.7,Lost
+CUST-0891,59,Male,Sri Lanka,Desktop,Sports,13,887.66,68.28,285,2.9,0,True,1.3,Lost
+CUST-0892,25,Male,India,Desktop,Electronics,6,481.31,80.22,83,2.4,0,True,1.4,Potential Loyalist
+CUST-0893,53,Male,India,Desktop,Home & Living,9,373.65,41.52,155,4.9,1,True,0.2,Regular
+CUST-0894,26,Female,Sri Lanka,Mobile,Home & Living,14,564.23,40.3,235,2.1,4,False,4.7,Regular
+CUST-0895,61,Male,UAE,Mobile,Beauty,12,762.41,63.53,220,3.4,2,True,4.6,Regular
+CUST-0896,59,Female,Sri Lanka,Desktop,Sports,16,626.77,39.17,335,2.8,1,True,0.5,Lost
+CUST-0897,47,Male,Sri Lanka,Desktop,Beauty,6,108.99,18.16,268,2.4,4,False,1.8,Regular
+CUST-0898,32,Male,Sri Lanka,Tablet,Beauty,3,630.33,210.11,250,2.0,0,True,4.5,At Risk
+CUST-0899,35,Female,Sri Lanka,Mobile,Home & Living,17,731.22,43.01,40,3.1,1,True,4.0,Loyal
+CUST-0900,31,Male,Sri Lanka,Tablet,Sports,7,58.88,8.41,193,1.9,3,False,2.9,Regular
+CUST-0901,36,Female,Sri Lanka,Mobile,Home & Living,18,767.29,42.63,76,2.4,1,True,3.5,Potential Loyalist
+CUST-0902,33,Female,UK,Mobile,Electronics,14,1885.14,134.65,68,1.8,3,False,2.2,Potential Loyalist
+CUST-0903,43,Female,Sri Lanka,Desktop,Sports,7,193.01,27.57,120,1.2,2,True,1.9,Regular
+CUST-0904,53,Female,UAE,Desktop,Fashion,1,1050.16,1050.16,271,1.5,2,True,2.6,At Risk
+CUST-0905,19,Female,UAE,Desktop,Sports,16,1119.47,69.97,171,4.6,2,True,1.5,Regular
+CUST-0906,22,Male,India,Mobile,Fashion,8,775.0,96.88,226,4.0,0,False,3.1,Regular
+CUST-0907,61,Female,Sri Lanka,Desktop,Home & Living,17,415.68,24.45,351,4.3,3,False,0.8,Lost
+CUST-0908,30,Female,UAE,Mobile,Home & Living,4,730.61,182.65,28,1.3,3,True,2.2,Potential Loyalist
+CUST-0909,58,Female,India,Mobile,Sports,11,352.54,32.05,260,4.4,3,False,3.4,Regular
+CUST-0910,31,Female,Australia,Desktop,Sports,11,928.83,84.44,189,3.8,2,False,1.3,Regular
+CUST-0911,42,Male,UAE,Desktop,Sports,18,906.09,50.34,109,4.5,1,False,1.3,Regular
+CUST-0912,62,Male,Sri Lanka,Mobile,Fashion,14,346.55,24.75,328,4.6,2,False,1.8,Lost
+CUST-0913,31,Female,UAE,Mobile,Fashion,19,1169.21,61.54,310,2.7,0,False,4.8,Lost
+CUST-0914,24,Male,UAE,Desktop,Home & Living,17,676.58,39.8,186,4.3,3,True,1.2,Regular
+CUST-0915,33,Female,Sri Lanka,Mobile,Sports,15,511.06,34.07,98,3.4,2,True,0.3,Regular
+CUST-0916,26,Male,India,Mobile,Fashion,16,322.27,20.14,311,4.2,0,False,3.2,Lost
+CUST-0917,26,Female,Sri Lanka,Mobile,Electronics,8,628.83,78.6,27,4.5,2,False,4.3,Loyal
+CUST-0918,47,Male,Sri Lanka,Mobile,Fashion,6,697.73,116.29,180,2.2,3,True,4.8,Regular
+CUST-0919,55,Female,India,Desktop,Sports,17,110.48,6.5,314,2.6,4,True,0.8,Lost
+CUST-0920,36,Female,Sri Lanka,Mobile,Fashion,7,404.28,57.75,27,3.8,0,False,0.6,Loyal
+CUST-0921,48,Female,Australia,Mobile,Fashion,9,575.53,63.95,191,2.7,1,False,1.0,Regular
+CUST-0922,63,Female,Sri Lanka,Mobile,Beauty,12,459.18,38.27,84,1.7,3,False,2.8,Potential Loyalist
+CUST-0923,61,Female,India,Mobile,Fashion,15,617.67,41.18,262,3.3,4,True,4.3,Regular
+CUST-0924,47,Female,UAE,Desktop,Fashion,4,419.72,104.93,193,4.6,1,False,0.1,Regular
+CUST-0925,46,Male,Sri Lanka,Desktop,Beauty,9,227.6,25.29,107,4.2,0,False,0.7,Regular
+CUST-0926,31,Female,Sri Lanka,Mobile,Fashion,16,413.72,25.86,263,3.6,3,False,3.7,Regular
+CUST-0927,19,Male,Sri Lanka,Mobile,Home & Living,9,902.59,100.29,287,4.0,2,False,2.4,Lost
+CUST-0928,39,Female,UK,Mobile,Fashion,19,1806.91,95.1,315,3.7,1,True,4.5,Lost
+CUST-0929,32,Male,Sri Lanka,Mobile,Home & Living,14,380.05,27.15,10,3.9,1,False,3.3,Loyal
+CUST-0930,26,Female,Sri Lanka,Mobile,Home & Living,9,351.16,39.02,349,1.3,2,False,3.5,Lost
+CUST-0931,24,Female,India,Mobile,Fashion,13,54.97,4.23,342,4.7,1,True,4.0,Lost
+CUST-0932,59,Female,Sri Lanka,Mobile,Home & Living,16,251.93,15.75,245,1.3,3,True,0.7,Regular
+CUST-0933,18,Male,Sri Lanka,Mobile,Home & Living,5,111.9,22.38,162,3.9,1,True,4.7,Regular
+CUST-0934,31,Female,UAE,Mobile,Electronics,4,1158.6,289.65,288,4.8,1,False,4.4,Lost
+CUST-0935,45,Female,India,Desktop,Sports,1,467.1,467.1,137,1.1,1,False,1.8,Regular
+CUST-0936,41,Female,Sri Lanka,Mobile,Home & Living,5,209.29,41.86,340,1.2,4,True,4.2,Lost
+CUST-0937,39,Male,Sri Lanka,Desktop,Sports,16,250.75,15.67,286,1.1,4,True,3.5,Lost
+CUST-0938,58,Male,Sri Lanka,Desktop,Beauty,19,199.06,10.48,81,3.4,0,True,5.0,Regular
+CUST-0939,54,Male,Sri Lanka,Mobile,Sports,16,574.91,35.93,143,4.2,3,True,4.8,Regular
+CUST-0940,26,Male,India,Desktop,Sports,10,623.21,62.32,73,1.0,4,False,2.2,Potential Loyalist
+CUST-0941,28,Female,Sri Lanka,Desktop,Fashion,7,159.17,22.74,261,1.4,1,False,4.7,Regular
+CUST-0942,51,Male,India,Mobile,Sports,16,193.79,12.11,194,4.1,2,True,4.2,Regular
+CUST-0943,49,Male,UAE,Desktop,Fashion,8,1241.64,155.21,106,3.0,1,True,4.1,Regular
+CUST-0944,21,Male,India,Mobile,Beauty,6,190.01,31.67,270,1.8,2,False,4.0,Regular
+CUST-0945,31,Male,Sri Lanka,Mobile,Electronics,8,718.19,89.77,129,4.2,0,True,4.3,Regular
+CUST-0946,19,Female,India,Tablet,Home & Living,9,667.43,74.16,232,2.8,4,False,0.7,Regular
+CUST-0947,39,Female,UAE,Tablet,Home & Living,17,688.32,40.49,210,1.2,4,False,2.4,Regular
+CUST-0948,34,Male,UAE,Tablet,Electronics,5,1099.71,219.94,83,4.3,2,False,1.9,Potential Loyalist
+CUST-0949,55,Female,Sri Lanka,Desktop,Home & Living,12,479.79,39.98,120,2.1,1,True,0.9,Regular
+CUST-0950,41,Male,India,Desktop,Sports,17,164.31,9.67,338,1.5,0,False,2.7,Lost
+CUST-0951,55,Female,UAE,Mobile,Home & Living,8,577.04,72.13,331,1.7,4,True,4.5,Lost
+CUST-0952,61,Female,UK,Mobile,Electronics,18,1313.85,72.99,271,3.9,1,False,2.1,Lost
+CUST-0953,59,Male,Sri Lanka,Desktop,Fashion,4,254.94,63.73,55,2.2,2,False,0.3,Regular
+CUST-0954,59,Female,India,Mobile,Beauty,14,48.54,3.47,87,2.3,0,False,1.8,Regular
+CUST-0955,28,Male,UK,Mobile,Fashion,11,1049.7,95.43,129,2.6,1,False,3.3,Regular
+CUST-0956,37,Male,Sri Lanka,Desktop,Beauty,18,767.53,42.64,183,3.9,0,True,3.3,Regular
+CUST-0957,63,Female,UAE,Desktop,Sports,14,699.23,49.95,326,4.0,4,True,1.5,Lost
+CUST-0958,48,Female,Sri Lanka,Mobile,Electronics,5,787.23,157.45,115,3.5,0,False,4.2,Regular
+CUST-0959,32,Male,UAE,Mobile,Beauty,19,1597.51,84.08,337,3.4,2,False,4.4,Lost
+CUST-0960,60,Male,India,Mobile,Electronics,18,533.48,29.64,266,4.4,3,False,0.2,Regular
+CUST-0961,48,Male,UK,Desktop,Electronics,3,597.88,199.29,130,4.4,0,False,2.4,Regular
+CUST-0962,62,Male,Sri Lanka,Mobile,Beauty,13,134.56,10.35,342,3.5,3,False,2.9,Lost
+CUST-0963,58,Male,India,Mobile,Electronics,12,582.52,48.54,335,1.7,0,True,3.3,Lost
+CUST-0964,27,Male,UAE,Mobile,Electronics,8,699.3,87.41,280,1.4,0,False,0.2,Lost
+CUST-0965,42,Female,India,Mobile,Fashion,2,279.17,139.59,288,2.4,3,True,1.5,At Risk
+CUST-0966,36,Female,India,Mobile,Fashion,12,128.06,10.67,207,2.5,0,False,2.4,Regular
+CUST-0967,45,Male,UAE,Desktop,Fashion,7,1259.06,179.87,253,2.9,2,False,2.9,Regular
+CUST-0968,21,Male,Sri Lanka,Mobile,Sports,6,664.72,110.79,31,3.9,4,False,1.5,Loyal
+CUST-0969,27,Female,India,Desktop,Fashion,12,786.07,65.51,13,4.3,0,False,2.2,Champion
+CUST-0970,29,Male,UAE,Mobile,Fashion,11,1155.49,105.04,73,2.6,1,False,4.3,Potential Loyalist
+CUST-0971,23,Female,UAE,Mobile,Sports,2,446.39,223.19,90,3.8,1,True,0.6,Potential Loyalist
+CUST-0972,54,Female,Sri Lanka,Desktop,Electronics,9,150.68,16.74,22,4.1,0,False,1.8,Loyal
+CUST-0973,49,Female,Sri Lanka,Mobile,Electronics,18,806.58,44.81,164,2.0,3,False,1.8,Regular
+CUST-0974,38,Male,India,Mobile,Home & Living,15,544.9,36.33,183,4.8,1,False,1.9,Regular
+CUST-0975,26,Female,Sri Lanka,Mobile,Electronics,9,624.59,69.4,246,2.5,2,False,1.4,Regular
+CUST-0976,61,Female,India,Mobile,Fashion,8,82.71,10.34,198,3.3,4,False,4.7,Regular
+CUST-0977,22,Male,Sri Lanka,Desktop,Electronics,14,495.2,35.37,198,4.1,0,False,5.0,Regular
+CUST-0978,51,Female,Sri Lanka,Mobile,Fashion,13,608.19,46.78,273,1.2,1,False,0.3,Lost
+CUST-0979,40,Female,Sri Lanka,Tablet,Electronics,13,409.38,31.49,102,2.1,1,False,4.2,Regular
+CUST-0980,64,Male,India,Mobile,Home & Living,18,424.22,23.57,262,1.9,4,True,3.3,Regular
+CUST-0981,60,Female,Sri Lanka,Tablet,Sports,14,354.88,25.35,305,4.9,0,False,1.6,Lost
+CUST-0982,42,Male,Australia,Mobile,Fashion,5,1500.07,300.01,8,2.2,3,True,3.0,Loyal
+CUST-0983,31,Male,Sri Lanka,Desktop,Fashion,7,611.57,87.37,122,4.1,2,True,3.0,Regular
+CUST-0984,63,Female,UAE,Mobile,Fashion,6,1193.68,198.95,288,1.8,3,False,3.5,Lost
+CUST-0985,19,Male,India,Mobile,Fashion,13,481.1,37.01,137,1.5,0,True,0.6,Regular
+CUST-0986,31,Female,Sri Lanka,Mobile,Fashion,8,915.06,114.38,149,4.2,4,False,4.7,Regular
+CUST-0987,32,Male,UAE,Mobile,Electronics,8,1111.88,138.99,242,1.1,4,False,3.2,Regular
+CUST-0988,31,Male,Sri Lanka,Mobile,Home & Living,1,573.42,573.42,317,2.4,3,True,0.9,At Risk
+CUST-0989,33,Male,UK,Mobile,Beauty,16,867.03,54.19,212,3.0,2,True,0.9,Regular
+CUST-0990,59,Male,UK,Mobile,Sports,19,966.78,50.88,215,1.4,1,False,3.8,Regular
+CUST-0991,52,Male,Sri Lanka,Desktop,Home & Living,16,328.85,20.55,241,4.7,1,True,2.2,Regular
+CUST-0992,31,Female,Sri Lanka,Desktop,Home & Living,18,352.09,19.56,258,2.3,1,False,1.4,Regular
+CUST-0993,42,Female,Sri Lanka,Desktop,Electronics,2,637.41,318.7,95,5.0,3,False,1.3,Regular
+CUST-0994,56,Female,Sri Lanka,Mobile,Fashion,6,583.89,97.31,143,3.4,4,False,4.2,Regular
+CUST-0995,21,Female,Sri Lanka,Mobile,Fashion,1,644.64,644.64,280,3.7,0,False,2.7,At Risk
+CUST-0996,50,Female,UAE,Tablet,Home & Living,2,778.7,389.35,168,1.4,3,True,2.2,Regular
+CUST-0997,40,Male,Sri Lanka,Mobile,Beauty,1,774.62,774.62,335,2.7,3,True,0.6,At Risk
+CUST-0998,20,Male,Sri Lanka,Desktop,Sports,3,539.41,179.8,89,4.0,4,True,1.4,Potential Loyalist
+CUST-0999,57,Female,India,Desktop,Home & Living,14,319.31,22.81,77,4.5,3,True,2.0,Potential Loyalist
+CUST-1000,34,Male,Sri Lanka,Desktop,Electronics,10,218.45,21.84,203,1.2,2,False,2.7,Regular

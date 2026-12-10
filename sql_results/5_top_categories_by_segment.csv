@@ -1,0 +1,19 @@
+Customer_Segment,Preferred_Category,Customers,Category_Rank
+At Risk,Fashion,21,1
+At Risk,Home & Living,20,2
+At Risk,Electronics,20,3
+Champion,Fashion,11,1
+Champion,Electronics,5,2
+Champion,Home & Living,3,3
+Lost,Electronics,56,1
+Lost,Fashion,51,2
+Lost,Home & Living,45,3
+Loyal,Fashion,36,1
+Loyal,Electronics,24,2
+Loyal,Home & Living,21,3
+Potential Loyalist,Electronics,30,1
+Potential Loyalist,Home & Living,27,2
+Potential Loyalist,Fashion,17,3
+Regular,Electronics,143,1
+Regular,Fashion,120,2
+Regular,Home & Living,114,3
